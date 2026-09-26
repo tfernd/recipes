@@ -1,0 +1,231 @@
+<!-- =========================================================================
+     RECIPE SHEET (modal drawer)
+     ========================================================================= -->
+<div id="recipeModal" class="sheet" aria-hidden="true">
+  <button
+    id="modalPrevBtn"
+    type="button"
+    data-action="step-sheet"
+    data-arg="-1"
+    hidden
+    class="modal-nav-btn modal-nav-prev"
+    aria-label="Previous recipe"
+    data-i18n-attr="aria-label:modalPrev"
+  >
+    <svg class="icon icon-lg" aria-hidden="true">
+      <use href="#i-arrow-left"></use>
+    </svg>
+  </button>
+  <button
+    id="modalNextBtn"
+    type="button"
+    data-action="step-sheet"
+    data-arg="1"
+    hidden
+    class="modal-nav-btn modal-nav-next"
+    aria-label="Next recipe"
+    data-i18n-attr="aria-label:modalNext"
+  >
+    <svg class="icon icon-lg" aria-hidden="true">
+      <use href="#i-arrow-right"></use>
+    </svg>
+  </button>
+  <div
+    id="modalBox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    tabindex="-1"
+    class="sheet-box smooth-scroll"
+  >
+    <!-- Sticky slim bar: the title fades in once the big one scrolls away -->
+    <div id="modalTopbar" class="modal-topbar">
+      <div class="grab" aria-hidden="true"></div>
+      <p id="modalBarTitle" class="bar-title" aria-hidden="true"></p>
+
+      <div class="modal-actions">
+        <button
+          id="modalCopyBtn"
+          type="button"
+          data-action="copy"
+          aria-label="Copy for WhatsApp"
+          title="Copy for WhatsApp"
+          data-i18n-attr="title:modalCopy;aria-label:modalCopy"
+          class="copy-btn icon-btn"
+        >
+          <svg class="icon icon-copy" aria-hidden="true">
+            <use href="#i-copy"></use>
+          </svg>
+          <svg class="icon icon-check" aria-hidden="true">
+            <use href="#i-check"></use>
+          </svg>
+        </button>
+
+        <button
+          id="modalLangBtn"
+          type="button"
+          data-action="toggle-lang"
+          class="btn btn-ghost"
+          title="Switch language / Changer de langue"
+          aria-label="Switch language / Changer de langue"
+        >
+          <span id="modalLangFlag">🇫🇷</span>
+          <span id="modalLangText">FR</span>
+        </button>
+
+        <button
+          type="button"
+          data-action="close-sheet"
+          aria-label="Close"
+          data-i18n-attr="aria-label:modalClose;title:modalClose"
+          class="icon-btn"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="modalBody" class="modal-body">
+      <!-- Title, sensory line and badges -->
+      <div class="modal-intro">
+        <h2 id="modalTitle" class="sheet-title"></h2>
+        <p id="modalSubtitle" class="modal-subtitle"></p>
+        <div class="chip-row">
+          <span id="modalOriginTag" class="chip" hidden></span>
+          <span id="modalCourseTag" class="chip"></span>
+          <span id="modalDifficultyTag" class="chip"></span>
+        </div>
+      </div>
+
+      <!-- The four stat chips: appliance, heat, cook time, total time -->
+      <div class="stat-row">
+        <div class="chip chip-stat">
+          <svg class="icon" aria-hidden="true">
+            <use id="modalApplianceIcon" href="#i-pot"></use>
+          </svg>
+          <span class="chip-label" data-i18n="modalAppliance">Cooked in</span>
+          <span id="modalApplianceVal" class="chip-value"></span>
+        </div>
+        <div class="chip chip-stat">
+          <svg class="icon" aria-hidden="true"><use href="#i-flame"></use></svg>
+          <span class="chip-label" data-i18n="modalThermal">Heat</span>
+          <span id="modalThermalVal" class="chip-value"></span>
+        </div>
+        <div class="chip chip-stat">
+          <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+          <span class="chip-label" data-i18n="modalCook">Cook Time</span>
+          <span id="modalCookVal" class="chip-value"></span>
+        </div>
+        <div class="chip chip-stat">
+          <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+          <span class="chip-label" data-i18n="modalTotal">Total Time</span>
+          <span id="modalTotalVal" class="chip-value"></span>
+        </div>
+      </div>
+
+      <!-- Why it works: a quiet disclosure the reader opens on purpose -->
+      <details class="fold">
+        <summary class="fold-summary">
+          <span data-i18n="modalScience">Why it works</span>
+          <svg class="icon icon-sm" aria-hidden="true">
+            <use href="#i-chevron"></use>
+          </svg>
+        </summary>
+        <div id="modalScience" class="fold-body"></div>
+      </details>
+
+      <!-- Ingredients with the servings stepper -->
+      <section>
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="modalIngredients">
+            Ingredients
+          </h3>
+
+          <div class="stepper" role="group" aria-labelledby="modal-lbl-yield">
+            <span class="sr-only" id="modal-lbl-yield" data-i18n="modalYield"
+              >Servings:</span
+            >
+            <button
+              id="servingsLess"
+              type="button"
+              data-action="servings"
+              data-arg="-1"
+              aria-label="Fewer servings"
+              data-i18n-attr="aria-label:servingsLess"
+              class="stepper-btn"
+            >
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-minus"></use>
+              </svg>
+            </button>
+            <span class="stepper-value" aria-live="polite">
+              <span id="modalServingsCount" class="stepper-count">4</span>
+              <span id="modalServingsUnit" class="stepper-unit"></span>
+            </span>
+            <button
+              id="servingsMore"
+              type="button"
+              data-action="servings"
+              data-arg="1"
+              aria-label="More servings"
+              data-i18n-attr="aria-label:servingsMore"
+              class="stepper-btn"
+            >
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-plus"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <ul id="modalIngredientsList" class="ing-list">
+          <!-- Injected via JavaScript from template -->
+        </ul>
+      </section>
+
+      <!-- Method: a rail of steps, some with a timer -->
+      <section>
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="modalSteps">Method</h3>
+          <button
+            type="button"
+            id="modalCookReset"
+            data-action="reset-cook"
+            data-i18n="cookReset"
+            class="btn btn-ghost"
+            hidden
+          >
+            Start over
+          </button>
+        </div>
+        <div id="modalSteps" class="modal-steps">
+          <!-- Injected via JavaScript from template -->
+        </div>
+      </section>
+
+      <!-- Cues -->
+      <section>
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="modalProTips">Useful cues</h3>
+        </div>
+        <div id="modalProTipsList" class="callout-list" data-tone="tip"></div>
+      </section>
+
+      <!-- Watch-outs -->
+      <section>
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="modalGotchas">What to watch</h3>
+        </div>
+        <div id="modalGotchasList" class="callout-list" data-tone="alert"></div>
+      </section>
+
+      <!-- Ideas: only when the recipe has some -->
+      <section id="modalIdeasSection" hidden>
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="modalIdeas">Ideas</h3>
+        </div>
+        <div id="modalIdeasList" class="callout-list" data-tone="idea"></div>
+      </section>
+    </div>
+  </div>
+</div>

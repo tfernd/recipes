@@ -1,0 +1,184 @@
+id: chili-con-carne
+title:
+  en: '*Chili con carne*'
+  fr: '*Chili con carne*'
+subtitle:
+  en: Minced beef and red beans in a thick, spiced tomato sauce
+  fr: Bœuf haché et haricots rouges dans une sauce tomate épaisse et épicée
+origin:
+  flag: 🇺🇸
+  country:
+    en: United States
+    fr: États-Unis
+collection: world_classics
+course: main_savory
+appliance: stovetop_pot
+difficulty: 1
+baseServings: 6
+yieldUnit:
+  en: servings
+  fr: portions
+timings:
+  prepMin: 10
+  cookMin: 40
+  restMin: 0
+  totalMin: 50
+thermal:
+  tempC: null
+  label:
+    en: Gentle simmer, after a browning
+    fr: Mijotage doux, après coloration
+  vessel:
+    en: Braiser or Dutch oven
+    fr: Sauteuse ou cocotte
+tags:
+- beef
+ingredients:
+- item:
+    en: Minced beef
+    fr: Viande hachée de bœuf
+  amount: 600
+  unit: g
+- item:
+    en: Red kidney beans
+    fr: Haricots rouges
+  amount: 500
+  unit: g
+  notes:
+    en: drained weight from one large can, about 800 g net, rinsed
+    fr: poids égoutté d'une grande boîte, environ 800 g net, rincés
+- item:
+    en: Tomato pulp
+    fr: Pulpe de tomates
+  amount: 400
+  unit: g
+  notes:
+    en: one standard can, pulp or *passata*
+    fr: une boîte standard, pulpe ou *passata*
+- item:
+    en: Tomato paste
+    fr: Concentré de tomate
+  amount: 2
+  unit: tbsp
+- item:
+    en: Onion
+    fr: Oignon
+  amount: 1
+  unit: large
+  notes:
+    en: finely minced
+    fr: émincé fin
+- item:
+    en: Chili spice mix
+    fr: Mélange d'épices pour chili
+  amount: 20
+  unit: g
+  notes:
+    en: one shop packet
+    fr: un sachet du commerce
+- item:
+    en: Chicken stock cube
+    fr: Cube de bouillon de volaille
+  amount: 0.5
+  unit: piece
+  notes:
+    en: crumbled, about 5 g
+    fr: émietté, environ 5 g
+- item:
+    en: Olive oil
+    fr: Huile d'olive
+  amount: 15
+  unit: ml
+  notes:
+    en: a thin stream, about 1 tbsp
+    fr: un filet, environ 1 c. à s.
+steps:
+- en: '**Heat** the olive oil in the braiser over **medium heat**. Add the minced onion and the beef and **brown** them together for about **8 minutes**, breaking the meat into small crumbs, until no pink is left and the bottom of the pan starts to colour.'
+  fr: '**Chauffez** l''huile d''olive dans la sauteuse à **feu moyen**. Ajoutez l''oignon émincé et la viande, et **faites revenir** le tout environ **8 minutes** en émiettant la viande, jusqu''à ce qu''il ne reste plus de rose et que le fond de la sauteuse commence à colorer.'
+  timer:
+    minutes: 8
+    label:
+      en: Brown the beef
+      fr: Faire revenir
+- en: '**Stir in** the crumbled half cube, the tomato paste, the tomato pulp, and the chili spices. **Scrape** the bottom with a wooden spoon so the brown crust there dissolves into the sauce.'
+  fr: '**Ajoutez** le demi-cube émietté, le concentré de tomate, la pulpe de tomates et les épices. **Grattez** le fond à la cuillère en bois pour que les sucs bruns se dissolvent dans la sauce.'
+- en: '**Simmer** gently, uncovered, for **20 minutes**, stirring every **4 minutes**. The sauce thickens, darkens a little, and turns glossy.'
+  fr: '**Laissez mijoter** doucement, à découvert, **20 minutes**, en remuant toutes les **4 minutes**. La sauce épaissit, fonce un peu et devient brillante.'
+  timer:
+    minutes: 20
+    label:
+      en: Simmer, uncovered
+      fr: Mijoter à découvert
+    every:
+      minutes: 4
+      label:
+        en: Stir
+        fr: Remuez
+- en: '**Drain** and rinse the beans, then fold them gently into the sauce.'
+  fr: '**Égouttez** et rincez les haricots, puis incorporez-les délicatement à la sauce.'
+- en: '**Simmer** on low for **10 minutes**, with only a few lazy bubbles, until the sauce clings to the beans. Taste, and add salt only if it needs it.'
+  fr: '**Poursuivez** à feu doux **10 minutes**, avec seulement quelques bulles paresseuses, jusqu''à ce que la sauce enrobe les haricots. Goûtez, et salez seulement si besoin.'
+  timer:
+    minutes: 10
+    label:
+      en: Simmer with beans
+      fr: Mijoter avec haricots
+science:
+  en: |-
+    A good chili is a thick sauce that **clings** to every spoonful, with browned, savoury meat and beans that stay whole.
+
+    Minced beef is already in small pieces, so it cooks through fast. The **8 minutes** of browning are about flavour: the surface of the meat turns brown (the *Maillard reaction*) and leaves a **dark crust** on the pan, which dissolves into the sauce once the tomato goes in.
+
+    The tomato pulp is the only liquid. With the **lid off**, water escapes as steam, so the sauce concentrates and turns **glossy** instead of watery.
+
+    Canned beans are **already cooked**. They only need to heat through and take on the sauce, which is why they go in last and stay at a gentle simmer.
+  fr: |-
+    Un bon chili, c'est une sauce épaisse qui **tient** à chaque cuillerée, avec une viande bien colorée et des haricots qui restent entiers.
+
+    La viande hachée est déjà en petits morceaux, elle cuit donc vite. Les **8 minutes** de coloration servent au goût : la surface de la viande brunit (la réaction de *Maillard*) et laisse des **sucs foncés** au fond, qui se dissolvent dans la sauce dès que la tomate arrive.
+
+    La pulpe de tomate est le seul liquide. **Sans couvercle**, l'eau part en vapeur : la sauce se concentre et devient **brillante** au lieu de rester aqueuse.
+
+    Les haricots en boîte sont **déjà cuits**. Ils doivent seulement chauffer et prendre le goût de la sauce, c'est pour ça qu'ils arrivent en dernier et restent à petit frémissement.
+proTips:
+- en: Break the meat into **small crumbs** as it browns. A packed lump steams in its own juice and stays grey inside, and you lose the brown crust that flavours the sauce.
+  fr: Émiettez la viande en **petits grains** pendant la coloration. Un bloc tassé cuit à la vapeur dans son jus, reste gris au cœur, et vous perdez les sucs qui parfument la sauce.
+- en: Before adding the beans, drag a spoon across the bottom of the pan. If the **trail stays open** for a second, the sauce has reduced enough.
+  fr: Avant d'ajouter les haricots, tracez un sillon au fond de la sauteuse avec une cuillère. Si le **sillon reste ouvert** une seconde, la sauce est assez réduite.
+- en: It is often **better the next day**. Cool it, keep it in the fridge, and reheat gently. Many cooks find the spices taste rounder once the sauce has sat.
+  fr: Il est souvent **meilleur le lendemain**. Laissez refroidir, gardez-le au réfrigérateur et réchauffez doucement. Beaucoup de cuisiniers trouvent les épices plus rondes une fois la sauce reposée.
+gotchas:
+- en: '[alert]Covering the pot during the **20 minutes**[/alert]. The steam stays in, and the sauce stays thin and watery. Leave the lid off so it can reduce.'
+  fr: '[alert]Couvrir pendant les **20 minutes**[/alert]. La vapeur reste enfermée, et la sauce reste fluide et aqueuse. Laissez sans couvercle pour qu''elle réduise.'
+- en: '[alert]A hard boil after the beans go in[/alert]. The skins split and the chili turns grainy and mushy. Keep it at a few lazy bubbles for the **10 minutes**.'
+  fr: '[alert]Une forte ébullition après les haricots[/alert]. Les peaux éclatent et le chili devient granuleux et pâteux. Gardez quelques bulles paresseuses pendant les **10 minutes**.'
+- en: '[alert]Salting on top of the spice packet and the cube[/alert]. Both are already salty, and the sauce ends up harsh. Taste at the end, then salt only if it needs it.'
+  fr: '[alert]Saler en plus du sachet et du cube[/alert]. Les deux sont déjà salés, et la sauce devient agressive. Goûtez à la fin, puis salez seulement si besoin.'
+ideas:
+- en: '**Dark chocolate.** Stir it in with the beans in step 4 and let it melt. It adds depth and darkens the sauce, and in this small amount it does not taste of chocolate.'
+  fr: '**Chocolat noir.** Ajoutez-le avec les haricots à l''étape 4 et laissez-le fondre. Il donne de la profondeur et fonce la sauce, et à cette petite dose il n''a pas goût de chocolat.'
+  ingredients:
+  - item:
+      en: Dark chocolate
+      fr: Chocolat noir
+    amount: 20
+    unit: g
+    notes:
+      en: 70% cocoa
+      fr: 70 % de cacao
+- en: '**Lime and coriander.** Squeeze the lime and scatter the leaves over each bowl just before serving, after step 5. The sharp, fresh note lifts the rich, spiced sauce. The cooking does not change.'
+  fr: '**Citron vert et coriandre.** Pressez le citron vert et parsemez les feuilles sur chaque assiette juste avant de servir, après l''étape 5. La note vive et fraîche relève la sauce riche et épicée. La cuisson ne change pas.'
+  ingredients:
+  - item:
+      en: Lime
+      fr: Citron vert
+    amount: 1
+    unit: piece
+  - item:
+      en: Fresh coriander
+      fr: Coriandre fraîche
+    amount: 0.5
+    unit: bunch
+    notes:
+      en: leaves only
+      fr: feuilles seulement

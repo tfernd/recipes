@@ -1,0 +1,211 @@
+id: pilaf-oignon-ail
+title:
+  en: Classic Onion & Garlic *Pilaf* Rice
+  fr: Riz *pilaf* oignon et ail
+subtitle:
+  en: Pearled long grains cooked in aromatic stock until fluffy and separated
+  fr: Grains longs nacrés au bouillon parfumé, légers et détachés
+origin:
+  flag: 🇫🇷
+  country:
+    en: France
+    fr: France
+collection: world_classics
+course: main_savory
+appliance: stovetop_pot
+difficulty: 1
+baseServings: 4
+yieldUnit:
+  en: servings
+  fr: portions
+timings:
+  prepMin: 10
+  cookMin: 20
+  restMin: 5
+  totalMin: 35
+thermal:
+  tempC: null
+  label:
+    en: Stovetop simmer
+    fr: Mijotage
+  vessel:
+    en: Heavy saucepan
+    fr: Sauteuse lourde
+tags:
+- rice
+ingredients:
+- item:
+    en: Long-grain rice
+    fr: Riz long
+  amount: 250
+  unit: g
+  notes:
+    en: '*basmati* or jasmine, rinsed and drained'
+    fr: '*basmati* ou jasmin, rincé et égoutté'
+- item:
+    en: Chicken or vegetable stock
+    fr: Bouillon de volaille ou de légumes
+  amount: 375
+  unit: ml
+  notes:
+    en: boiling hot
+    fr: bouillant
+- item:
+    en: Yellow onion
+    fr: Oignon jaune
+  amount: 1
+  unit: piece
+  notes:
+    en: finely minced
+    fr: émincé fin
+- item:
+    en: Garlic
+    fr: Ail
+  amount: 2
+  unit: piece
+  notes:
+    en: minced cloves
+    fr: gousses émincées
+- item:
+    en: Butter
+    fr: Beurre
+  amount: 30
+  unit: g
+  notes:
+    en: unsalted
+    fr: doux
+- item:
+    en: Olive oil
+    fr: Huile d'olive
+  amount: 15
+  unit: ml
+- item:
+    en: Bay leaf
+    fr: Feuille de laurier
+  amount: 1
+  unit: piece
+- item:
+    en: Fresh thyme
+    fr: Thym frais
+  amount: 2
+  unit: piece
+  notes:
+    en: sprigs
+    fr: branches
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 3
+  unit: g
+steps:
+- en: '**Rinse** the rice in cold water, swirling it with your hand, until the water runs **almost clear** (3 or 4 changes). Drain in a sieve for **5 minutes**.'
+  fr: '**Rincez** le riz à l''eau froide en le brassant à la main, jusqu''à ce que l''eau soit **presque claire** (3 ou 4 eaux). Égouttez dans une passoire **5 minutes**.'
+  timer:
+    minutes: 5
+    label:
+      en: Drain the rice
+      fr: Riz à égoutter
+- en: '**Warm** the butter and oil over **medium heat** until the butter foams. Add the onion and garlic and **sweat** them for about **4 minutes**, stirring, until soft and translucent with no colour.'
+  fr: '**Chauffez** le beurre et l''huile à **feu moyen** jusqu''à ce que le beurre mousse. Ajoutez l''oignon et l''ail et faites **suer** environ **4 minutes** en remuant, jusqu''à ce qu''ils soient tendres et translucides, sans coloration.'
+  timer:
+    minutes: 4
+    label:
+      en: Sweat onion and garlic
+      fr: Suer oignon et ail
+- en: '**Add** the drained rice and stir for about **2 minutes** to *nacrer* it: each grain takes a glossy coat of fat, the tips turn translucent, and the pan smells faintly nutty.'
+  fr: '**Ajoutez** le riz égoutté et remuez environ **2 minutes** pour le *nacrer* : chaque grain se couvre d''un film brillant de gras, les pointes deviennent translucides et la sauteuse sent légèrement la noisette.'
+  timer:
+    minutes: 2
+    label:
+      en: Toast the rice
+      fr: Nacrer le riz
+- en: '**Pour in** the boiling stock (it will hiss), add the bay leaf, thyme, and salt, and stir **once** to level the rice. Bring back to a **full simmer**.'
+  fr: '**Versez** le bouillon bouillant (il crépite), ajoutez le laurier, le thym et le sel, puis remuez **une seule fois** pour niveler le riz. Ramenez à **frémissement franc**.'
+- en: '**Cover** tightly, turn the heat to **low**, and cook for **15 minutes** without lifting the lid.'
+  fr: '**Couvrez** hermétiquement, passez à **feu doux** et laissez cuire **15 minutes** sans soulever le couvercle.'
+  timer:
+    minutes: 15
+    label:
+      en: Rice, lid on
+      fr: Riz à couvert
+- en: '**Rest** off the heat, lid on, for **5 minutes**. Remove the bay and thyme, then **fluff** with a fork, lifting the grains instead of stirring them.'
+  fr: '**Laissez reposer** hors du feu, couvercle fermé, **5 minutes**. Retirez laurier et thym, puis **égrenez** à la fourchette en soulevant les grains sans les mélanger.'
+  timer:
+    minutes: 5
+    label:
+      en: Rest, lid on
+      fr: Repos couvercle fermé
+science:
+  en: |-
+    The whole point of a pilaf is rice where every grain stays whole and falls away from its neighbours. Stickiness comes from starch, so the method is really about managing it.
+
+    Rinsing washes off the **loose starch dust** left from milling. Left on, that dust dissolves into the stock and glues the grains together.
+
+    Toasting the rice in butter (*nacrage*) **coats each grain in fat** and slightly firms its outer layer. The grain can still drink the stock, but it gives up much less starch as it swells.
+
+    Once the lid is on, the grains soak up the hot stock and the starch inside softens and swells. Cooks call this **gelatinization**. It works from the **outside in**, which is why the centre is the last part to turn tender.
+
+    The **rest** off the heat lets the trapped steam finish that centre while the outside of each grain firms up a little. That is why the rice **falls apart** under a fork instead of clumping.
+  fr: |-
+    Tout l'intérêt d'un pilaf, c'est un riz dont chaque grain reste entier et se détache de ses voisins. Ce qui colle, c'est l'amidon : toute la méthode consiste à le maîtriser.
+
+    Le rinçage enlève la **poussière d'amidon** laissée par le polissage. Si on la garde, elle se dissout dans le bouillon et colle les grains entre eux.
+
+    Faire revenir le riz dans le beurre (*nacrage*) **enrobe chaque grain de gras** et raffermit un peu sa couche extérieure. Le grain boit toujours le bouillon, mais il relâche beaucoup moins d'amidon en gonflant.
+
+    Une fois couvert, le grain absorbe le bouillon chaud et l'amidon à l'intérieur ramollit et gonfle. C'est la **gélatinisation**. Elle avance **de l'extérieur vers le cœur** : voilà pourquoi le centre est le dernier à devenir tendre.
+
+    Le **repos** hors du feu laisse la vapeur enfermée finir le cœur, pendant que l'extérieur du grain se raffermit un peu. C'est pour ça que le riz **s'égrène** à la fourchette au lieu de former des paquets.
+proTips:
+- en: During the toast, the rice should **rustle** in the pan like dry sand and its edges turn **pearly**. If it still clumps, it went in wet; keep stirring another minute.
+  fr: 'Pendant le nacrage, le riz doit **crisser** dans la sauteuse comme du sable sec et ses bords devenir **nacrés**. S''il colle encore en paquets, il était mouillé : prolongez d''une minute.'
+- en: After the rest, look for **small steam holes** on a flat surface and no liquid at the bottom when you tilt the pan. Those holes are the vents the steam used to cook every layer evenly.
+  fr: Après le repos, la surface plate doit montrer de **petits trous de vapeur**, sans liquide au fond quand vous inclinez la sauteuse. Ces trous sont les cheminées par où la vapeur a cuit chaque couche de façon égale.
+- en: 'The key ratio is [accent]**1.5** ml of stock per gram of rice[/accent]. Keep it when you scale up, and keep a similar pot: a wider pan loses more steam and may need a splash more.'
+  fr: 'Le ratio clé est [accent]**1,5** ml de bouillon par gramme de riz[/accent]. Gardez-le quand vous augmentez les quantités, avec une sauteuse semblable : plus large, elle perd plus de vapeur et peut demander un filet de plus.'
+gotchas:
+- en: '[alert]Lifting the lid or stirring during the **15 minutes**[/alert]. Steam escapes, the top stays hard while the bottom overcooks, and the spoon breaks the softened grains into paste. Trust the timer and check only after the rest.'
+  fr: '[alert]Ouvrir ou remuer pendant les **15 minutes**[/alert]. La vapeur s''échappe, le dessus reste dur pendant que le fond surcuit, et la cuillère écrase les grains ramollis en pâte. Faites confiance au minuteur et vérifiez seulement après le repos.'
+- en: '[alert]Browning the onion or garlic[/alert]. Garlic burns fast and turns bitter, and brown flecks tint the rice. Keep the heat at medium, and add a spoon of water if the pan starts to colour.'
+  fr: '[alert]Colorer l''oignon ou l''ail[/alert]. L''ail brûle vite et devient amer, et des points bruns teintent le riz. Restez à feu moyen, et ajoutez une cuillère d''eau si la sauteuse commence à colorer.'
+- en: '[alert]Heat too high once covered[/alert]. The bottom scorches before the top is cooked, and you smell toast through the lid. Use the **lowest** flame and a heavy pan.'
+  fr: '[alert]Feu trop fort une fois couvert[/alert]. Le fond attache avant que le dessus soit cuit, et une odeur de grillé passe le couvercle. Prenez le feu **le plus doux** et une sauteuse lourde.'
+ideas:
+- en: '**Saffron.** Steep it in the boiling stock before you pour the stock in at step 4. It colours the rice gold and scents it. The method and the times stay the same.'
+  fr: '**Safran.** Faites-le infuser dans le bouillon bouillant avant de le verser, à l''étape 4. Il colore le riz en jaune doré et le parfume. La méthode et les temps ne changent pas.'
+  ingredients:
+  - item:
+      en: Saffron
+      fr: Safran
+    amount: 1
+    unit: pinch
+    notes:
+      en: threads
+      fr: pistils
+- en: '**Carrots.** Stir them in with the rice in step 3 and cook them together. They sweeten the rice and soften in the same time. In this small amount they give off little water, so the stock usually stays the same.'
+  fr: '**Carottes.** Ajoutez-les avec le riz à l''étape 3 et faites-les cuire ensemble. Elles adoucissent le riz et ramollissent dans le même temps. À cette petite dose, elles rendent peu d''eau : le bouillon reste en général le même.'
+  ingredients:
+  - item:
+      en: Carrot
+      fr: Carotte
+    amount: 100
+    unit: g
+    notes:
+      en: grated
+      fr: râpée
+- en: '**Toasted almonds and parsley.** Toast the almonds in a dry pan until golden, then scatter them with the chopped parsley over the rice after fluffing in step 6. They add a nutty crunch and a fresh green note.'
+  fr: '**Amandes grillées et persil.** Faites griller les amandes à sec dans une poêle jusqu''à ce qu''elles soient dorées, puis parsemez-les avec le persil haché sur le riz égrené, à l''étape 6. Elles ajoutent un croquant de noisette et une note verte et fraîche.'
+  ingredients:
+  - item:
+      en: Flaked almonds
+      fr: Amandes effilées
+    amount: 30
+    unit: g
+  - item:
+      en: Flat-leaf parsley
+      fr: Persil plat
+    amount: 0.25
+    unit: bunch
+    notes:
+      en: chopped
+      fr: haché

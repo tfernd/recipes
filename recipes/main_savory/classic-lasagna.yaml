@@ -1,0 +1,228 @@
+id: classic-lasagna
+title:
+  en: Lasagne alla Bolognese
+  fr: Lasagnes à la bolognaise
+subtitle:
+  en: Layered baked pasta with slow meat ragù and creamy béchamel
+  fr: Pâtes au four superposées de ragù de viande et béchamel onctueuse
+origin:
+  flag: 🇮🇹
+  country:
+    en: Italy
+    fr: Italie
+collection: family_heritage
+course: main_savory
+appliance: oven
+difficulty: 2
+baseServings: 6
+yieldUnit:
+  en: servings
+  fr: portions
+timings:
+  prepMin: 35
+  cookMin: 55
+  restMin: 15
+  totalMin: 105
+thermal:
+  tempC: 180
+  label:
+    en: Oven 180°C
+    fr: Four 180 °C
+  vessel:
+    en: Baking dish, about 30 by 20 cm
+    fr: Plat à gratin, environ 30 sur 20 cm
+tags:
+- beef
+- pasta
+ingredients:
+- item:
+    en: Ground beef
+    fr: Bœuf haché
+  amount: 500
+  unit: g
+  notes:
+    en: about 15% fat
+    fr: environ 15 % de matière grasse
+- item:
+    en: Tomato coulis
+    fr: Coulis de tomate
+  amount: 600
+  unit: g
+  notes:
+    en: plain purée
+    fr: purée nature
+- item:
+    en: Yellow onion
+    fr: Oignon jaune
+  amount: 2
+  unit: piece
+  notes:
+    en: finely chopped
+    fr: hachés fin
+- item:
+    en: Olive oil
+    fr: Huile d'olive
+  amount: 30
+  unit: ml
+- item:
+    en: Butter
+    fr: Beurre
+  amount: 40
+  unit: g
+- item:
+    en: All-purpose flour
+    fr: Farine T45
+  amount: 40
+  unit: g
+- item:
+    en: Whole milk
+    fr: Lait entier
+  amount: 600
+  unit: ml
+  notes:
+    en: warm or room temperature
+    fr: tiède ou à température ambiante
+- item:
+    en: Ground nutmeg
+    fr: Noix de muscade râpée
+  amount: 1
+  unit: pinch
+- item:
+    en: Dried lasagna sheets
+    fr: Feuilles de lasagne sèches
+  amount: 250
+  unit: g
+  notes:
+    en: no-boil or regular
+    fr: sans précuisson
+- item:
+    en: Parmesan cheese
+    fr: Parmesan
+  amount: 60
+  unit: g
+  notes:
+    en: freshly grated
+    fr: fraîchement râpé
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 8
+  unit: g
+  notes:
+    en: divided between sauce, béchamel, and seasoning
+    fr: réparti entre la sauce, la béchamel et l'assaisonnement
+- item:
+    en: Black pepper
+    fr: Poivre noir
+  amount: 1
+  unit: pinch
+steps:
+- en: '**Sauté** the chopped onions in the **30 ml** of olive oil over medium heat for **5 minutes** until soft and translucent. Add the **500 g** of ground beef and break it up with a spoon.'
+  fr: '**Faites revenir** les oignons hachés dans les **30 ml** d''huile d''olive à feu moyen pendant **5 minutes** jusqu''à ce qu''ils soient translucides. Ajoutez les **500 g** de bœuf haché en l''émiettant à la cuillère.'
+  timer:
+    minutes: 5
+    label:
+      en: Sweat the onions
+      fr: Faire revenir l'oignon
+- en: '**Brown** the beef for about **8 minutes** until the moisture evaporates and the meat begins to sizzle.'
+  fr: '**Faites dorer** la viande environ **8 minutes** jusqu''à ce que l''eau s''évapore et commence à grésiller.'
+  timer:
+    minutes: 8
+    label:
+      en: Brown the beef
+      fr: Faire dorer la viande
+- en: '**Stir in** the **600 g** of tomato coulis, half of the salt, and a pinch of pepper. Simmer over low heat for **20 minutes**.'
+  fr: '**Versez** les **600 g** de coulis de tomate, la moitié du sel et une pincée de poivre. Laissez mijoter à feu doux **20 minutes**.'
+  timer:
+    minutes: 20
+    label:
+      en: Sauce simmer
+      fr: Mijoter la sauce
+- en: '**Melt** the **40 g** of butter in a saucepan over medium-low heat. Add the **40 g** of flour and whisk constantly for **2 minutes** to cook out the raw flour taste without letting it brown.'
+  fr: '**Faites fondre** les **40 g** de beurre dans une casserole à feu doux. Ajoutez les **40 g** de farine et fouettez sans arrêt pendant **2 minutes** pour cuire la farine crue sans la colorer.'
+  timer:
+    minutes: 2
+    label:
+      en: Cook the roux
+      fr: Cuire le roux
+- en: '**Pour** in the **600 ml** of milk in a thin stream while whisking vigorously to prevent lumps. Simmer gently for **5 minutes** until thickened to a coat-the-spoon sauce. Whisk in the nutmeg and remaining salt.'
+  fr: '**Versez** les **600 ml** de lait en filet en fouettant vivement pour éviter les grumeaux. Laissez frémir doucement **5 minutes** jusqu''à ce que la sauce nappe la cuillère. Incorporez la muscade et le reste de sel.'
+  timer:
+    minutes: 5
+    label:
+      en: Simmer the béchamel
+      fr: Frémir la béchamel
+- en: '**Heat** the oven to **180°C**. Coat the bottom of the baking dish with a thin ladle of meat sauce. Lay down a single layer of pasta sheets without overlapping.'
+  fr: '**Préchauffez** le four à **180 °C**. Nappez le fond du plat à gratin d''une fine louche de sauce à la viande. Disposez une couche de feuilles de pâte sans les chevaucher.'
+- en: '**Layer** meat sauce, béchamel, and pasta sheets, repeating for 3 to 4 tiers. Finish the top layer with generous béchamel and scatter the **60 g** of grated parmesan evenly over the surface.'
+  fr: '**Superposez** sauce viande, béchamel et feuilles de pâte en répétant sur 3 à 4 niveaux. Terminez par une généreuse couche de béchamel et parsemez les **60 g** de parmesan râpé de manière homogène.'
+- en: '**Bake** uncovered at **180°C** for **25 to 30 minutes** until bubbling hot and deeply golden on top.'
+  fr: '**Enfournez** à découvert à **180 °C** pendant **25 à 30 minutes** jusqu''à ce que le dessus gratine et bouillonne.'
+  timer:
+    minutes: 25
+    label:
+      en: Bake
+      fr: Cuisson au four
+- en: '**Rest** for **15 minutes** before slicing so the layers set cleanly.'
+  fr: '**Laissez reposer** **15 minutes** avant de couper pour que les couches se tiennent nettement.'
+  timer:
+    minutes: 15
+    label:
+      en: Rest before slicing
+      fr: Repos avant de couper
+science:
+  en: |-
+    The goal of baked lasagne is tender, distinct **pasta layers** bound by rich ragù and creamy béchamel, topped with a crisp cheesy crust.
+
+    Cooking the flour and butter mixture creates a *roux*. Heat coats starch granules with fat so they disperse without clumping. As milk warms to **85°C**, starch swells and bursts, releasing amylose molecules that thicken the liquid into a silky **emulsion**.
+
+    Dry pasta sheets absorb hot liquid directly from the sauces during baking. Keeping the meat sauce and béchamel slightly loose ensures sufficient **water migration** into the sheets, hydrating the starch without requiring prior boiling.
+
+    High heat at **180°C** triggers the *Maillard reaction* and cheese protein denaturation, forming a **golden crust** on top while bubbling heat cooks the inner pasta sheets through.
+
+    Resting the dish for **15 minutes** after baking is essential for starch retrogradation. As temperature drops below **70°C**, gelatinized starches firm up and stabilize the layers so each portion cuts into neat slices instead of collapsing.
+  fr: |-
+    Le but d'un gratin de lasagnes est d'obtenir des **couches de pâtes** fondantes et bien nettes, liées par un ragù savoureux et une béchamel crémeuse, sous une croûte croustillante.
+
+    Cuire le beurre et la farine produit un *roux*. La matière grasse enrobe chaque grain d'amidon pour qu'il se disperse sans grumeaux. Dès que le lait atteint **85 °C**, l'amidon gonfle et libère de l'amylose qui épaissit le liquide en une **émulsion** soyeuse.
+
+    Les feuilles de lasagnes sèches absorbent directement l'eau des sauces pendant la cuisson. Conserver un coulis et une béchamel souples garantit une **migration d'eau** suffisante vers la pâte, hydratant l'amidon sans précuisson à l'eau.
+
+    La chaleur à **180 °C** active la réaction de *Maillard* et la fonte des protéines du fromage, créant une **croûte dorée** pendant que l'ébullition interne cuit les pâtes à cœur.
+
+    Le repos de **15 minutes** après cuisson est indispensable à la rétrogradation de l'amidon. Lorsque la température descend sous **70 °C**, l'amidon gélifié se raffermit et stabilise les couches, permettant de découper des portions nettes sans que le gratin ne s'effondre.
+proTips:
+- en: Keep the bottom corners covered with sauce before adding pasta. A dry base causes sheet corners to **curl and harden** into brittle chips.
+  fr: Nappez bien le fond et les coins de sauce avant de poser la pâte. Un fond sec fait **rebiquer et durcir** les coins en morceaux cassants.
+- en: Warm the milk slightly before pouring it into the hot roux. Cold milk shocks the butter fat and **slows gelatinization**, increasing the risk of lumps.
+  fr: Tiédissez légèrement le lait avant de l'ajouter au roux chaud. Le lait froid fige le beurre et **ralentit la gélatinisation**, augmentant le risque de grumeaux.
+gotchas:
+- en: '[alert]Simmering the sauces until they are too thick[/alert]. Dry sheets absorb around **100 ml** of moisture to soften, so overly thick sauces leave undercooked, chalky pasta in the center.'
+  fr: '[alert]Faire réduire les sauces jusqu''à ce qu''elles soient trop épaisses[/alert]. Les pâtes sèches boivent environ **100 ml** de liquide pour cuire, des sauces trop épaisses laissent donc un cœur dur et farineux.'
+- en: '[alert]Cutting the gratin immediately out of the oven[/alert]. Boiling hot béchamel flows freely like liquid, turning your slices into a puddle on the plate. Let it cool on the counter for **15 minutes** first.'
+  fr: '[alert]Couper le gratin dès la sortie du four[/alert]. La béchamel brûlante coule comme un liquide et transforme les tranches en flaque dans l''assiette. Laissez tiédir **15 minutes** sur le plan de travail.'
+- en: '[alert]Overlapping the dry pasta sheets[/alert]. Doubled dough layers fail to hydrate evenly and stay **chewy and raw**. Leave a tiny gap between sheets to allow sauce to flow around them.'
+  fr: '[alert]Faire chevaucher les feuilles de lasagnes crues[/alert]. Les épaisseurs doublées ne s''hydratent pas et restent **fermes et crues**. Laissez un léger espace pour que la sauce s''infiltre entre chaque feuille.'
+ideas:
+- en: '**Pancetta.** Dice it and let it render in the oil for a few minutes before the onions go in, in step 1. It adds savoury depth to the sauce. It is salty, so taste before you add the salt in step 2.'
+  fr: '**Poitrine ou pancetta.** Coupez-la en dés et faites-la fondre dans l''huile quelques minutes avant les oignons, à l''étape 1. Elle apporte de la profondeur à la sauce. Elle est salée : goûtez avant de saler à l''étape 2.'
+  ingredients:
+  - item:
+      en: Pancetta
+      fr: Poitrine de porc
+    amount: 100
+    unit: g
+    notes:
+      en: or plain bacon lardons, diced
+      fr: ou lardons nature, en dés
+- en: '**Beef and pork.** Swap part of the ground beef for minced pork in step 1. The sauce turns a little richer and softer, and the times stay the same.'
+  fr: '**Bœuf et porc.** Remplacez une partie du bœuf haché par du porc haché, à l''étape 1. La sauce devient un peu plus riche et plus tendre, et les temps ne changent pas.'
+  ingredients:
+  - item:
+      en: Minced pork
+      fr: Porc haché
+    amount: 200
+    unit: g
+    notes:
+      en: in place of the same weight of ground beef
+      fr: à la place du même poids de bœuf haché

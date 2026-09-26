@@ -1,0 +1,179 @@
+id: galettes-sarrasin
+title:
+  en: Buckwheat *galettes*
+  fr: '*Galettes* de sarrasin'
+subtitle:
+  en: Thin dark sheets, supple in the middle, lacy at the edge
+  fr: Feuilles fines et sombres, souples au centre, dentelle au bord
+origin:
+  flag: 🇫🇷
+  country:
+    en: France
+    fr: France
+collection: world_classics
+course: flatbread_dough
+appliance: stovetop_pan
+difficulty: 1
+baseServings: 12
+yieldUnit:
+  en: pieces
+  fr: pièces
+timings:
+  prepMin: 10
+  cookMin: 25
+  restMin: 120
+  totalMin: 155
+thermal:
+  tempC: 220
+  label:
+    en: Hot crepe pan, about 220°C
+    fr: Crêpière chaude, environ 220 °C
+  vessel:
+    en: Crepe pan
+    fr: Crêpière
+tags:
+- buckwheat
+ingredients:
+- item:
+    en: Cold water
+    fr: Eau froide
+  amount: 750
+  unit: ml
+  notes:
+    en: 75 cl, plus a splash after the rest if the batter thickens
+    fr: 75 cl, plus un filet après le repos si la pâte épaissit
+- item:
+    en: Buckwheat flour
+    fr: Farine de blé noir
+  amount: 330
+  unit: g
+  notes:
+    en: '*sarrasin*'
+    fr: '*sarrasin*'
+- item:
+    en: Egg
+    fr: Œuf
+  amount: 1
+  unit: piece
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 5
+  unit: g
+- item:
+    en: Butter
+    fr: Beurre
+  amount: 30
+  unit: g
+  notes:
+    en: for greasing the pan between galettes
+    fr: pour graisser la crêpière entre les galettes
+steps:
+- en: '**Whisk** a third of the cold water (about **250 ml**) with the buckwheat flour, the egg, and the salt into a thick, smooth paste with no dry lumps.'
+  fr: '**Fouettez** un tiers de l''eau froide (environ **250 ml**) avec la farine de blé noir, l''œuf et le sel, jusqu''à une pâte épaisse et lisse, sans grumeaux secs.'
+- en: '**Pour in** the rest of the water in a thin stream, still whisking, until the batter is **fluid**, like single cream.'
+  fr: '**Versez** le reste de l''eau en filet, sans cesser de fouetter, jusqu''à une pâte **fluide**, comme une crème liquide.'
+- en: '**Cover** and rest in the fridge for **2 hours**. Stir well: if the batter has thickened, whisk in a splash of cold water until it coats a ladle and still runs off.'
+  fr: '**Couvrez** et laissez reposer au frais **2 heures**. Remuez bien : si la pâte a épaissi, fouettez un filet d''eau froide jusqu''à ce qu''elle nappe la louche et coule encore.'
+  timer:
+    minutes: 120
+    label:
+      en: Chill the batter
+      fr: Pâte au frais
+- en: '**Heat** the crepe pan to about **220°C** and wipe it lightly with butter. A drop of batter should **sizzle** and set at once.'
+  fr: '**Chauffez** la crêpière à environ **220 °C** et frottez-la légèrement de beurre. Une goutte de pâte doit **grésiller** et prendre aussitôt.'
+- en: '**Ladle** a round into the centre and spread it straight away with a *rozell* or the back of a spoon, to about **2 mm**.'
+  fr: '**Versez** une louche au centre et étalez-la aussitôt au *rozell* ou au dos d''une cuillère, sur environ **2 mm**.'
+- en: '**Cook** for **1 to 2 minutes**, until the edges turn lacy and brown, **lift** from the pan, and the top looks matte.'
+  fr: '**Cuisez** **1 à 2 minutes**, jusqu''à ce que les bords dentellent et brunissent, se **soulèvent**, et que le dessus soit mat.'
+  timer:
+    minutes: 1
+    label:
+      en: First side
+      fr: Premier côté
+- en: '**Flip** and cook the other side for **30 seconds** to **1 minute**.'
+  fr: '**Retournez** et cuisez l''autre face de **30 secondes** à **1 minute**.'
+  timer:
+    minutes: 0.5
+    label:
+      en: Second side
+      fr: Second côté
+- en: '**Repeat** with the rest of the batter, greasing again whenever the pan looks dry. Stack the galettes under a clean cloth so they stay supple.'
+  fr: '**Recommencez** avec le reste de la pâte, en regraissant dès que la crêpière paraît sèche. Empilez les galettes sous un linge propre pour qu''elles restent souples.'
+science:
+  en: |-
+    A good galette is thin, supple in the middle, and **crisp and lacy at the edge**, with the nutty, slightly bitter taste of buckwheat.
+
+    Buckwheat flour has **no gluten**, so there is no stretchy network to hold the batter together the way there is in wheat. The structure has to come from the *starch and the egg*.
+
+    That is why the **thick paste** comes first: with only a third of the water, you can whisk out every lump *before* the batter turns thin. The **2 hour** rest then gives the flour time to soak up the water fully.
+
+    On the hot pan, the soaked starch swells and sets (**gelatinization**) and the egg firms up within a minute or two. Together they hold the thin sheet, so you can **lift and fold** it without tearing.
+  fr: |-
+    Une bonne galette est fine, souple au centre, **croustillante et dentelée au bord**, avec le goût de noisette un peu amer du sarrasin.
+
+    La farine de blé noir n'a **pas de gluten** : il n'y a pas de réseau élastique pour tenir la pâte comme avec le blé. La tenue doit venir de *l'amidon et de l'œuf*.
+
+    C'est pour ça qu'on commence par une **pâte épaisse** : avec un tiers de l'eau seulement, on peut chasser tous les grumeaux *avant* que la pâte devienne fluide. Le repos de **2 heures** laisse ensuite à la farine le temps d'absorber toute l'eau.
+
+    Sur la crêpière chaude, l'amidon gorgé d'eau gonfle et se fige (**gélatinisation**) et l'œuf prend en une minute ou deux. Ensemble, ils tiennent la feuille fine, qu'on peut **soulever et plier** sans la déchirer.
+proTips:
+- en: After the rest, the batter should **coat the ladle** and still run off. Buckwheat keeps drinking water as it sits, so a thicker batter is normal, and a splash of cold water brings it back.
+  fr: Après le repos, la pâte doit **napper la louche** et couler encore. Le sarrasin continue de boire l'eau en reposant, une pâte plus épaisse est donc normale, et un filet d'eau froide la rattrape.
+- en: Spread the batter the **moment** it hits the pan. It sets within seconds, and a puddle left alone cooks thick, steams, and stays pale.
+  fr: Étalez la pâte à l'**instant** où elle touche la crêpière. Elle prend en quelques secondes, et une flaque laissée seule cuit épaisse, à la vapeur, et reste pâle.
+- en: The **first galette** is a test. If it sticks or tears, the pan was not hot enough or needs a little more butter.
+  fr: La **première galette** sert d'essai. Si elle accroche ou se déchire, la crêpière n'était pas assez chaude ou manque d'un peu de beurre.
+gotchas:
+- en: '[alert]Skipping the **2 hour** rest[/alert]. The flour has not soaked up the water, so the sheet is weak and tears as soon as you lift an edge. Cover the bowl and give it the time.'
+  fr: '[alert]Sauter le repos de **2 heures**[/alert]. La farine n''a pas absorbé l''eau, la feuille est fragile et se déchire dès qu''on soulève un bord. Couvrez le saladier et laissez-lui le temps.'
+- en: '[alert]A pan that is not hot enough[/alert]. The batter steams instead of setting, sticks, and tears. Wait until a drop sizzles, at about **220°C**, and grease again when the surface looks dry.'
+  fr: '[alert]Une crêpière pas assez chaude[/alert]. La pâte cuit à la vapeur au lieu de prendre, accroche et se déchire. Attendez qu''une goutte grésille, vers **220 °C**, et regraissez dès que la surface paraît sèche.'
+- en: '[alert]Pouring all the water in at once[/alert]. The flour floats in lumps you cannot whisk out, and they cook into hard specks. Start with a third of the water, whisk smooth, then thin it.'
+  fr: '[alert]Verser toute l''eau d''un coup[/alert]. La farine flotte en grumeaux impossibles à fouetter, qui cuisent en petits points durs. Commencez par un tiers de l''eau, lissez, puis allongez.'
+ideas:
+- en: '**Ham, cheese and egg.** After you flip the galette in step 7, lay the cheese and ham on the cooked side, crack the egg in the middle, and fold the four sides toward the centre into a square. Cook until the white sets and the cheese melts. It turns the galette from a base into a meal.'
+  fr: '**Jambon, fromage et œuf.** Après avoir retourné la galette à l''étape 7, posez le fromage et le jambon sur la face cuite, cassez l''œuf au milieu et rabattez les quatre côtés vers le centre pour former un carré. Laissez cuire jusqu''à ce que le blanc prenne et que le fromage fonde. La galette passe de base à repas.'
+  ingredients:
+  - item:
+      en: Egg
+      fr: Œuf
+    amount: 12
+    unit: piece
+  - item:
+      en: Cooked ham
+      fr: Jambon blanc
+    amount: 12
+    unit: piece
+    notes:
+      en: one slice per galette
+      fr: une tranche par galette
+  - item:
+      en: Emmental
+      fr: Emmental
+    amount: 300
+    unit: g
+    notes:
+      en: grated
+      fr: râpé
+- en: '**Goat cheese, honey and walnuts.** After you flip the galette in step 7, crumble the goat cheese and walnuts over the cooked side, fold the sides in and let the cheese soften. Drizzle the honey on top. The mild sweetness softens the bitter note of the buckwheat.'
+  fr: '**Chèvre, miel et noix.** Après avoir retourné la galette à l''étape 7, émiettez le chèvre et les noix sur la face cuite, rabattez les côtés et laissez le fromage s''attendrir. Nappez de miel. La douceur adoucit l''amertume du sarrasin.'
+  ingredients:
+  - item:
+      en: Fresh goat cheese
+      fr: Fromage de chèvre frais
+    amount: 250
+    unit: g
+  - item:
+      en: Walnuts
+      fr: Noix
+    amount: 60
+    unit: g
+    notes:
+      en: shelled, roughly chopped
+      fr: décortiquées, concassées
+  - item:
+      en: Honey
+      fr: Miel
+    amount: 6
+    unit: tbsp

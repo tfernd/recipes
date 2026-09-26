@@ -1,0 +1,182 @@
+/* ==========================================================================
+   Recipes of Renault-Fernandes - Theme Tokens
+   The only place a colour value or a font stack is written. The build reads the
+   --color-<name>-<step> lines below and hands them to Tailwind (see theme.js);
+   those scales hold the same values as the semantic tokens, because the build
+   needs plain hex there.
+   Colour is for state and meaning only:
+     accent  = tappable, running, current step
+     success = done
+     danger  = watch-outs
+   Everything else is neutral. Dark mode redefines the same token names under
+   prefers-color-scheme. Print stays light.
+   ========================================================================== */
+:root {
+  color-scheme: light dark;
+
+  /* ---- Palette for Tailwind utilities (neutral scale and ember accent) ---- */
+  --color-flour-50: #fafaf9;
+  --color-flour-100: #f7f7f5;
+  --color-flour-200: #f1f1ef;
+  --color-flour-300: #e7e5e4;
+  --color-flour-400: #d6d3d1;
+  --color-flour-500: #a8a29e;
+  --color-flour-600: #6b6560;
+  --color-flour-700: #57534e;
+  --color-flour-800: #292524;
+  --color-flour-900: #1c1917;
+
+  --color-crust-50: #fff4ed;
+  --color-crust-100: #ffe6d5;
+  --color-crust-200: #fecbaa;
+  --color-crust-300: #fdab76;
+  --color-crust-400: #ff7a3d;
+  --color-crust-500: #cc420c;
+  --color-crust-600: #af3a0a;
+  --color-crust-700: #8f3008;
+  --color-crust-800: #702606;
+
+  --color-terracotta-500: #cc420c;
+  --color-terracotta-600: #af3a0a;
+
+  /* ---- Semantic colours: light ---- */
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f1f1ef;
+  --line: #e7e5e4;
+  --line-strong: #d6d3d1;
+  --text: #1c1917;
+  --text-muted: #6b6560;
+  --accent: #cc420c; /* ember; white on it is 4.8:1 */
+  --accent-hover: #af3a0a;
+  --accent-soft: color-mix(in srgb, var(--accent) 9%, transparent);
+  --accent-line: color-mix(in srgb, var(--accent) 40%, transparent);
+  --on-accent: #ffffff;
+  --success: #15803d;
+  --success-soft: color-mix(in srgb, var(--success) 9%, transparent);
+  --danger: #be123c;
+  --danger-soft: color-mix(in srgb, var(--danger) 9%, transparent);
+  --warn: #b45309;
+  --warn-soft: color-mix(in srgb, var(--warn) 10%, transparent);
+  --overlay: rgb(28 25 23 / 0.5);
+
+  /* Glass: translucent surface under blur (header, sheet bar, timer dock) */
+  --glass: color-mix(in srgb, var(--surface) 82%, transparent);
+
+  /* Two shadow levels plus one for floating sheets */
+  --shadow-1: 0 1px 2px rgb(28 25 23 / 0.06), 0 1px 1px rgb(28 25 23 / 0.04);
+  --shadow-2:
+    0 8px 24px -8px rgb(28 25 23 / 0.16), 0 2px 6px -2px rgb(28 25 23 / 0.08);
+  --shadow-3:
+    0 24px 56px -16px rgb(28 25 23 / 0.3), 0 6px 16px -6px rgb(28 25 23 / 0.12);
+
+  /* ---- Fonts ---- */
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ---- Type scale: nothing under 12px ---- */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-body: 0.9375rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.625rem;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --gutter: var(--space-4);
+
+  /* ---- Radius scale: 8 / 12 / 16 / pill ---- */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1rem;
+  --radius-pill: 9999px;
+
+  /* ---- Motion: short, ease-out on arrival, ease-in on exit ---- */
+  --ease-std: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+
+  /* ---- Sizes shared by components ---- */
+  --touch: 44px;
+  --sheet-width: 46rem;
+}
+
+/* ---- Dark: the same token names ---- */
+/* The reader's choice (data-theme on <html>, set by the toggle) wins over the system
+   setting. With no choice, the system decides. Print stays light. The dark values
+   are written twice because CSS cannot share one block between a media query and an
+   attribute: change both together. */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0d0c;
+    --surface: #1a1816;
+    --surface-2: #242220;
+    --line: #2e2b28;
+    --line-strong: #3b3733;
+    --text: #f5f5f4;
+    --text-muted: #a8a29e;
+    --accent: #ff7a3d;
+    --accent-hover: #ff9462;
+    --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+    --on-accent: #1c1917;
+    --success: #4ade80;
+    --danger: #fb7185;
+    --warn: #fbbf24;
+    --success-soft: color-mix(in srgb, var(--success) 6%, transparent);
+    --danger-soft: color-mix(in srgb, var(--danger) 6%, transparent);
+    --overlay: rgb(0 0 0 / 0.62);
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.5), 0 1px 1px rgb(0 0 0 / 0.3);
+    --shadow-2:
+      0 8px 24px -8px rgb(0 0 0 / 0.7), 0 2px 6px -2px rgb(0 0 0 / 0.5);
+    --shadow-3:
+      0 24px 56px -16px rgb(0 0 0 / 0.8), 0 6px 16px -6px rgb(0 0 0 / 0.5);
+  }
+}
+
+@media screen {
+  :root[data-theme="dark"] {
+    --bg: #0e0d0c;
+    --surface: #1a1816;
+    --surface-2: #242220;
+    --line: #2e2b28;
+    --line-strong: #3b3733;
+    --text: #f5f5f4;
+    --text-muted: #a8a29e;
+    --accent: #ff7a3d;
+    --accent-hover: #ff9462;
+    --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+    --on-accent: #1c1917;
+    --success: #4ade80;
+    --danger: #fb7185;
+    --warn: #fbbf24;
+    --success-soft: color-mix(in srgb, var(--success) 6%, transparent);
+    --danger-soft: color-mix(in srgb, var(--danger) 6%, transparent);
+    --overlay: rgb(0 0 0 / 0.62);
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.5), 0 1px 1px rgb(0 0 0 / 0.3);
+    --shadow-2:
+      0 8px 24px -8px rgb(0 0 0 / 0.7), 0 2px 6px -2px rgb(0 0 0 / 0.5);
+    --shadow-3:
+      0 24px 56px -16px rgb(0 0 0 / 0.8), 0 6px 16px -6px rgb(0 0 0 / 0.5);
+  }
+}

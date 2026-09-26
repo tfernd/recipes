@@ -1,0 +1,166 @@
+id: baguette
+title:
+  en: '*Baguette*'
+  fr: '*Baguette*'
+subtitle:
+  en: A thin crackling crust and an open, irregular crumb
+  fr: Croûte fine qui craque, mie ouverte et irrégulière
+origin:
+  flag: 🇫🇷
+  country:
+    en: France
+    fr: France
+collection: world_classics
+course: flatbread_dough
+appliance: oven
+difficulty: 3
+baseServings: 3
+yieldUnit:
+  en: pieces
+  fr: pièces
+timings:
+  prepMin: 40
+  cookMin: 25
+  restMin: 220
+  totalMin: 285
+thermal:
+  tempC: 250
+  label:
+    en: Oven 250°C, then 230°C, with steam
+    fr: Four 250 °C, puis 230 °C, avec buée
+  vessel:
+    en: Baking stone and a cast-iron pan
+    fr: Pierre et poêle en fonte
+tags:
+- bread
+ingredients:
+- item:
+    en: Wheat flour
+    fr: Farine de blé
+  amount: 500
+  unit: g
+  notes:
+    en: T65 or bread flour, about 11–12% protein
+    fr: T65 ou farine de force, environ 11–12 % de protéines
+- item:
+    en: Water
+    fr: Eau
+  amount: 325
+  unit: ml
+  notes:
+    en: about 24°C
+    fr: environ 24 °C
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 10
+  unit: g
+- item:
+    en: Instant yeast
+    fr: Levure instantanée
+  amount: 5
+  unit: g
+steps:
+- en: '**Mix** the flour, the **325 ml** of water, and the yeast by hand until no dry flour remains. Cover the bowl with plastic film, lay a cloth over it, and rest for **20 minutes** in a warm place.'
+  fr: '**Mélangez** la farine, les **325 ml** d''eau et la levure à la main jusqu''à ce qu''il ne reste plus de farine sèche. Couvrez le bol d''un film plastique, posez un linge dessus, et laissez reposer **20 minutes** au chaud.'
+  timer:
+    minutes: 20
+    label:
+      en: Rest, covered
+      fr: Repos couvert
+- en: '**Pinch** in the **10 g** of salt with a wet hand. Then give the dough **4 folds**, one every **30 minutes**, over a **2 hour** bulk at about **24°C**. For each fold, lift one side, stretch it up, lay it over the middle, and turn the bowl a quarter. Do all four sides. Stop when the dough is jiggly and about half again as large, not doubled.'
+  fr: '**Pincez** les **10 g** de sel avec une main mouillée. Donnez ensuite à la pâte **4 rabats**, un toutes les **30 minutes**, pendant une pousse de **2 heures** vers **24 °C**. À chaque rabat, levez un côté, étirez-le, posez-le au centre et tournez le bol d''un quart de tour. Faites les quatre côtés. Arrêtez quand la pâte tremble et a grossi d''environ la moitié, pas doublé.'
+  timer:
+    minutes: 30
+    label:
+      en: Next fold
+      fr: Prochain rabat
+    rounds: 4
+- en: '**Divide** the dough into 3 pieces of about **280 g** each. Pre-shape each into a loose log, seam down. Cover and rest **20 minutes** on the bench, so the gluten relaxes and shaping will not spring back.'
+  fr: '**Divisez** la pâte en 3 pâtons d''environ **280 g** chacun. Préformez chaque pâton en boudin lâche, soudure en dessous. Couvrez et laissez reposer **20 minutes** sur le plan de travail : le gluten se détend et le façonnage ne se rétractera pas.'
+  timer:
+    minutes: 20
+    label:
+      en: Rest the pieces
+      fr: Repos des pâtons
+- en: '**Shape** one piece at a time. Pat it into a rectangle, fold the top third down, and seal it with the heel of your hand. Turn the dough **180°** and fold again. Roll from the center outward, palms moving apart, until the loaf is about **40 cm** long with tapered tips. Seal the ends only once the length is there.'
+  fr: '**Façonnez** un pâton à la fois. Aplatissez-le en rectangle, rabattez le tiers du haut et soudez avec le talon de la main. Tournez la pâte de **180°** et rabattez encore. Roulez du centre vers les bouts, paumes qui s''écartent, jusqu''à environ **40 cm** de long, pointes effilées. Ne soudez les extrémités qu''une fois la longueur atteinte.'
+- en: '**Lay** the loaves seam-side up in the folds of a well-floured linen cloth so they keep their length, and cover them with a cloth. Proof in the same warm place for **45 to 60 minutes**, until a finger dent **springs back slowly**. They should look puffy, not doubled.'
+  fr: '**Posez** les pâtons soudure au-dessus dans les plis d''une toile de lin bien farinée pour qu''ils gardent leur longueur, et couvrez-les d''un linge. Faites apprêter au même endroit chaud **45 à 60 minutes**, jusqu''à ce qu''une empreinte de doigt **revienne lentement**. Ils doivent être gonflés, pas doublés.'
+  timer:
+    minutes: 45
+    label:
+      en: Proof
+      fr: Apprêt
+- en: '**Heat** the oven to **250°C** with a stone on the middle rack and an empty cast-iron pan on the bottom rack, for at least **45 minutes**. Turn the loaves out onto parchment on a peel or flat tray, seam down, and score each with **4 or 5** overlapping slashes, the blade at about **45°** and about **5 mm** deep.'
+  fr: '**Chauffez** le four à **250 °C** avec une pierre sur la grille du milieu et une poêle en fonte vide sur celle du bas, pendant au moins **45 minutes**. Retournez les pâtons sur un papier posé sur une pelle ou un plateau plat, soudure en dessous, et grignez chacun de **4 ou 5** coups qui se chevauchent, lame à environ **45°**, sur environ **5 mm** de profondeur.'
+  timer:
+    minutes: 45
+    label:
+      en: Oven preheat
+      fr: Préchauffage du four
+- en: '**Slide** the loaves, parchment and all, onto the stone. Pour about **150 ml** of boiling water into the hot pan and shut the door at once. Bake **10 minutes**.'
+  fr: '**Glissez** les pâtons, papier compris, sur la pierre. Versez environ **150 ml** d''eau bouillante dans la poêle chaude et refermez aussitôt. Cuisez **10 minutes**.'
+  timer:
+    minutes: 10
+    label:
+      en: Steam bake
+      fr: Cuisson vapeur
+- en: '**Open** the door briefly to let the steam out, drop the oven to **230°C**, and bake **12 to 15 minutes** more, until the crust is deep gold and the center reads about **96–98°C**. Cool on a rack.'
+  fr: '**Ouvrez** un instant la porte pour évacuer la buée, baissez à **230 °C**, et poursuivez **12 à 15 minutes**, jusqu''à une croûte bien dorée et un cœur vers **96–98 °C**. Refroidissez sur grille.'
+  timer:
+    minutes: 12
+    label:
+      en: Finish baking
+      fr: Fin de cuisson
+science:
+  en: |-
+    A good baguette is a **thin, crackling crust** around an open, irregular crumb. The dough builds the crumb, and the steam builds the crust.
+
+    Time does the kneading. **4 folds** over **2 hours** strengthen the gluten, so the dough stretches to 40 cm when you roll it instead of tearing. The gas from the yeast stays trapped in that network, and later it becomes the holes in the crumb.
+
+    The **20 minute** bench rest after dividing lets the gluten relax. A tense dough fights back and shrinks while you shape it; a rested one lengthens without effort.
+
+    In the oven, steam keeps the surface **moist and stretchy** for the first **10 minutes**, so the loaf can keep rising and the slashes can open into an *ear*. Then you let the steam out: the crust dries, browns, and turns thin and brittle, which is the crackle you hear as it cools.
+  fr: |-
+    Une bonne baguette, c'est une **croûte fine qui craque** autour d'une mie ouverte et irrégulière. La pâte fait la mie, et la buée fait la croûte.
+
+    Le temps remplace le pétrissage. **4 rabats** en **2 heures** renforcent le gluten : la pâte s'allonge à 40 cm sous les paumes sans se déchirer. Le gaz de la levure reste piégé dans ce réseau, et devient plus tard les alvéoles de la mie.
+
+    Le repos de **20 minutes** après la division détend le gluten. Une pâte tendue résiste et se rétracte pendant le façonnage ; une pâte reposée s'allonge sans effort.
+
+    Au four, la buée garde la surface **humide et souple** pendant les **10 premières minutes** : le pain peut encore gonfler et les grignes s'ouvrir en *oreille*. Ensuite on évacue la buée : la croûte sèche, dore, devient fine et cassante, et c'est le craquement qu'on entend en refroidissant.
+proTips:
+- en: Aim for a dough near **24°C** after mixing. Colder and the **2 hour** bulk will not be enough; warmer and the dough slumps before the folds have built strength.
+  fr: Visez une pâte vers **24 °C** après le mélange. Plus froide, les **2 heures** de pousse ne suffisent pas ; plus chaude, elle s'affaisse avant que les rabats lui aient donné de la force.
+- en: 'Press a floured fingertip into a loaf: the dent should **spring back slowly**. If it snaps shut, the loaf needs more time; if it stays, bake it now, because a loaf that has fully doubled collapses when you score it.'
+  fr: 'Enfoncez un doigt fariné dans un pâton : l''empreinte doit **revenir lentement**. Si elle se referme d''un coup, il faut encore du temps ; si elle reste, enfournez tout de suite, car un pâton doublé s''affaisse à la grigne.'
+- en: The pan gives off a **burst of steam** as soon as the water lands. Open the door only as far as you need, and keep your face and forearm out of its path.
+  fr: La poêle dégage un **jet de vapeur** dès que l'eau tombe. N'ouvrez la porte que le nécessaire, et gardez visage et avant-bras hors de son chemin.
+gotchas:
+- en: '[alert]Steam after the door has hung open[/alert]. The burst escapes, the crust sets before the loaf finishes rising, and the skin stays dull and tight. Pour the **150 ml** and shut the door in one move.'
+  fr: '[alert]De la buée après une porte restée ouverte[/alert]. Le jet s''échappe, la croûte prend avant que le pain ait fini de gonfler, et la peau reste terne et serrée. Versez les **150 ml** et refermez d''un seul geste.'
+- en: '[alert]A slash straight down, or too shallow[/alert]. The cut does not peel open into an ear. Hold the blade at about **45°**, go about **5 mm** deep, and cut in one stroke, not a saw.'
+  fr: '[alert]Une grigne droite, ou trop superficielle[/alert]. Le coup ne s''ouvre pas en oreille. Tenez la lame à environ **45°**, entrez d''environ **5 mm** et tranchez d''un seul trait, sans scier.'
+- en: '[alert]Sealing the tips too early[/alert]. The dough tears in the middle when you try to reach **40 cm**. Roll out the full length first, then pinch the ends.'
+  fr: '[alert]Souder les pointes trop tôt[/alert]. Le pâton se déchire au milieu quand on cherche les **40 cm**. Allongez d''abord sur toute la longueur, puis pincez les bouts.'
+ideas:
+- en: '**Rye flour.** Swap part of the wheat flour for rye when you mix in step 1. The crumb gets a little denser and the taste more earthy. Rye drinks more water, so the dough may feel stiffer: add a splash of water if it does.'
+  fr: '**Farine de seigle.** Remplacez une partie de la farine de blé par du seigle au mélange, à l''étape 1. La mie devient un peu plus dense et le goût plus terreux. Le seigle boit plus d''eau, la pâte peut donc paraître plus ferme : ajoutez un filet d''eau si c''est le cas.'
+  ingredients:
+  - item:
+      en: Rye flour
+      fr: Farine de seigle
+    amount: 50
+    unit: g
+    notes:
+      en: T130, in place of the same weight of wheat flour
+      fr: T130, à la place du même poids de farine de blé
+- en: '**Seed crust.** Just before scoring in step 6, brush the loaves with water and sprinkle the seeds over them. They toast in the oven and add a nutty crunch to the crust. The method and the times stay the same.'
+  fr: '**Croûte aux graines.** Juste avant de grigner, à l''étape 6, passez un pinceau d''eau sur les pâtons et parsemez-les de graines. Elles grillent au four et ajoutent un croquant de noisette à la croûte. La méthode et les temps ne changent pas.'
+  ingredients:
+  - item:
+      en: Sesame seeds
+      fr: Graines de sésame
+    amount: 30
+    unit: g

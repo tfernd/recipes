@@ -1,0 +1,50 @@
+<template id="tmpl-card">
+  <div class="card-root" data-action="open" role="button" tabindex="0">
+    <!-- Chips: the live timer (only while one runs), appliance, course, level, origin -->
+    <div class="chip-row">
+      <span class="card-timer chip chip-solid" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+        <span class="card-timer-time num"></span>
+      </span>
+      <span class="card-appliance chip"></span>
+      <span class="card-course chip"></span>
+      <span class="card-difficulty chip"></span>
+      <span class="card-origin chip" hidden></span>
+    </div>
+
+    <div class="card-head">
+      <h3 class="card-title"></h3>
+      <p class="card-subtitle"></p>
+    </div>
+
+    <p class="card-science"></p>
+
+    <!-- A quiet stats line -->
+    <div class="card-stats">
+      <span class="card-stat">
+        <svg class="icon icon-sm" aria-hidden="true">
+          <use href="#i-flame"></use>
+        </svg>
+        <b class="card-cook-time"></b>
+        <span class="card-lbl-cook"></span>
+      </span>
+      <span class="card-stat">
+        <svg class="icon icon-sm" aria-hidden="true">
+          <use href="#i-clock"></use>
+        </svg>
+        <b class="card-total-time"></b>
+        <span class="card-lbl-total"></span>
+      </span>
+      <span class="card-stat">
+        <svg class="icon icon-sm" aria-hidden="true">
+          <use href="#i-users"></use>
+        </svg>
+        <b class="card-servings"></b>
+        <span class="card-lbl-yield"></span>
+      </span>
+      <svg class="icon icon-sm card-go" aria-hidden="true">
+        <use href="#i-arrow-right"></use>
+      </svg>
+    </div>
+  </div>
+</template>

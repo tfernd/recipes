@@ -1,0 +1,185 @@
+id: focaccia
+title:
+  en: '*Focaccia*'
+  fr: '*Focaccia*'
+subtitle:
+  en: Olive-oil flatbread, dimpled, with a crisp bottom
+  fr: Pain plat à l'huile d'olive, alvéolé, dessous croustillant
+origin:
+  flag: 🇮🇹
+  country:
+    en: Italy
+    fr: Italie
+collection: world_classics
+course: flatbread_dough
+appliance: oven
+difficulty: 2
+baseServings: 1
+yieldUnit:
+  en: pieces
+  fr: pièces
+timings:
+  prepMin: 25
+  cookMin: 20
+  restMin: 165
+  totalMin: 210
+thermal:
+  tempC: 230
+  label:
+    en: Oven 230°C
+    fr: Four 230 °C
+  vessel:
+    en: Sheet pan, about 30 by 20 cm
+    fr: Plaque, environ 30 sur 20 cm
+tags:
+- bread
+ingredients:
+- item:
+    en: Bread flour
+    fr: Farine de force
+  amount: 500
+  unit: g
+  notes:
+    en: or type 00
+    fr: ou type 00
+- item:
+    en: Water for the dough
+    fr: Eau pour la pâte
+  amount: 380
+  unit: ml
+  notes:
+    en: about 24°C. This is 76% of the flour weight.
+    fr: environ 24 °C. C'est 76 % du poids de farine.
+- item:
+    en: Water for the brine
+    fr: Eau pour la saumure
+  amount: 60
+  unit: ml
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 10
+  unit: g
+  notes:
+    en: in the dough
+    fr: dans la pâte
+- item:
+    en: Fine salt for the brine
+    fr: Sel fin pour la saumure
+  amount: 4
+  unit: g
+- item:
+    en: Instant yeast
+    fr: Levure instantanée
+  amount: 5
+  unit: g
+- item:
+    en: Olive oil
+    fr: Huile d'olive
+  amount: 60
+  unit: ml
+  notes:
+    en: 30 ml in the dough, 30 ml for the pan and the top
+    fr: 30 ml dans la pâte, 30 ml pour la plaque et le dessus
+steps:
+- en: '**Mix** the flour, the **380 ml** of water, and the yeast by hand until no dry flour remains. Cover the bowl with plastic film and a cloth. Rest **20 minutes** somewhere warm, usually in the sun.'
+  fr: '**Mélangez** la farine, les **380 ml** d''eau et la levure à la main jusqu''à ce qu''il ne reste plus de farine sèche. Couvrez le bol d''un film et d''un linge. Laissez **20 minutes** au chaud, souvent au soleil.'
+  timer:
+    minutes: 20
+    label:
+      en: Rest, covered
+      fr: Repos couvert
+- en: '**Pinch** in the **10 g** of salt and **30 ml** of the oil. Fold the dough three times, **20 minutes** apart. Wet one hand, lift a side, and lay it over the middle.'
+  fr: '**Pincez** les **10 g** de sel et **30 ml** d''huile. Rabattez la pâte trois fois, à **20 minutes** d''intervalle. Une main mouillée, levez un côté et posez-le au centre.'
+  timer:
+    minutes: 20
+    label:
+      en: Next fold
+      fr: Prochain rabat
+    rounds: 3
+- en: After the last fold, leave it covered until it is jiggly and about doubled, **40 to 60 minutes** more.
+  fr: Après le dernier rabat, laissez couvert jusqu'à ce qu'elle tremble et ait à peu près doublé, encore **40 à 60 minutes**.
+  timer:
+    minutes: 40
+    label:
+      en: Rise after folds
+      fr: Pousse après rabats
+- en: '**Oil** a sheet pan with **15 ml** of the remaining oil. Tip the dough in. Oil your fingers and stretch it toward the corners. If it snaps back, wait **15 minutes** and stretch again.'
+  fr: '**Huilez** une plaque avec **15 ml** de l''huile qui reste. Versez la pâte dedans. Huilez vos doigts et étirez-la vers les coins. Si elle revient, attendez **15 minutes** et étirez encore.'
+  timer:
+    minutes: 15
+    label:
+      en: Rest if it snaps back
+      fr: Repos si elle revient
+- en: '**Cover** and leave it in the warm place **30 to 40 minutes**, until the dough looks puffy in the pan.'
+  fr: '**Couvrez** et laissez au chaud **30 à 40 minutes**, jusqu''à ce que la pâte soit gonflée dans la plaque.'
+  timer:
+    minutes: 30
+    label:
+      en: Proof in the pan
+      fr: Apprêt en plaque
+- en: '**Stir** the **60 ml** of water with the **4 g** of salt. Pour the last **15 ml** of oil over the dough, then the brine. Press your fingertips down to the pan to make dimples. The brine should sit in the holes.'
+  fr: '**Mélangez** les **60 ml** d''eau avec les **4 g** de sel. Versez les derniers **15 ml** d''huile sur la pâte, puis la saumure. Enfoncez le bout des doigts jusqu''à la plaque pour faire des alvéoles. La saumure doit rester dans les trous.'
+- en: '**Heat** the oven to **230°C**. Bake **18 to 22 minutes**, until the top is gold and the bottom is crisp. The dimples stay paler. Cool on a rack so the underside does not steam.'
+  fr: '**Chauffez** le four à **230 °C**. Cuisez **18 à 22 minutes**, jusqu''à un dessus doré et un dessous croustillant. Les alvéoles restent plus claires. Refroidissez sur grille pour que le dessous ne cuise pas à la vapeur.'
+  timer:
+    minutes: 18
+    label:
+      en: Bake
+      fr: Cuisson
+science:
+  en: |-
+    A good focaccia has a **crisp, fried base**, an airy, open crumb, and pillowy pockets where olive oil and brine settle.
+
+    At **76%** hydration, water turns gluten networks loose and extensible. The short **20 minute** rest lets the flour hydrate completely without mechanical kneading, a process bakers call *autolyse*.
+
+    Folding the wet dough three times builds a **gluten network** gradually. Each fold stretches the sheet of dough over itself, aligning the proteins and trapping gas bubbles formed by the yeast.
+
+    Dimpling pushes the dough straight **to the pan**, locking in large gas bubbles around each indentation without deflating the whole sheet. Pouring the water-and-oil emulsion (*salamoia*) keeps the surface moist in the high **230°C** heat, preventing an early hard crust from forming and leaving the dimples pale and soft.
+
+    Resting on a wire rack immediately after baking lets **trapped steam escape**. Trapped inside the baking pan, bottom moisture condenses and softens the crust you just fried.
+  fr: |-
+    Une bonne focaccia offre une **base croustillante et dorée**, une mie très alvéolée et des creux moelleux où l'huile d'olive et la saumure se logent.
+
+    À **76 %** d'hydratation, l'eau rend le réseau de gluten souple et extensible. Le court repos de **20 minutes** permet à la farine de s'hydrater complètement sans pétrissage mécanique, ce que les boulangers appellent l'*autolyse*.
+
+    Rabattre la pâte trois fois développe progressivement le **réseau de gluten**. Chaque rabat étire le voile de pâte sur lui-même, alignant les protéines et emprisonnant les bulles de gaz créées par la levure.
+
+    Le cratérage enfonce la pâte **jusqu'à la plaque**, verrouillant de grandes bulles d'air autour de chaque alvéole sans dégonfler l'ensemble. L'émulsion d'eau et d'huile (*salamoia*) maintient la surface humide à **230 °C**, évitant qu'une croûte dure ne se fige trop vite et gardant les creux pâles et tendres.
+
+    Le repos immédiat sur grille permet à la **vapeur enfermée de s'échapper**. Restée dans la plaque, l'humidité du fond condense et ramollit la croûte tout juste dorée.
+proTips:
+- en: Dimple **to the pan** with flat fingertips. Shallow pokes spring back in the oven, and the brine spills over the rim.
+  fr: Creusez **jusqu'à la plaque** avec les doigts à plat. Des trous trop légers remontent à la cuisson, et la saumure déborde sur les bords.
+- en: Oil your fingertips generously before pressing. Dry skin **tears** the gas bubbles and the brine seeps straight underneath.
+  fr: Huilez généreusement vos doigts avant d'enfoncer. Une peau sèche **déchire** les poches d'air et la saumure file directement en dessous.
+gotchas:
+- en: '[alert]A dry or un-oiled pan[/alert]. High-hydration dough instantly welds itself to bare metal. Spread the **15 ml** of oil across the entire sheet before tipping the dough.'
+  fr: '[alert]Une plaque sèche ou mal huilée[/alert]. Une pâte très hydratée se soude instantanément au métal nu. Répartissez bien les **15 ml** d''huile sur toute la plaque avant d''y verser la pâte.'
+- en: '[alert]Cooling inside the metal pan[/alert]. Trapped steam condenses on the hot tray and turns the crisp fried base soggy within minutes. Transfer to a rack immediately.'
+  fr: '[alert]Laisser refroidir dans la plaque en métal[/alert]. La vapeur piégée condense sur la tôle chaude et ramollit la croûte dorée en quelques minutes. Glissez immédiatement sur une grille.'
+- en: '[alert]Water above 24°C in the dough[/alert]. Excessive heat weakens gluten and can stress or kill the yeast. Aim for water that feels barely lukewarm to the touch.'
+  fr: '[alert]Une eau à plus de 24 °C dans la pâte[/alert]. Une chaleur excessive fragilise le gluten et peut tuer la levure. Visez une eau à peine tiède au toucher.'
+ideas:
+- en: '**Rosemary.** Press the sprigs into the dimples at the end of step 6, once the brine is in. The oil around them carries the scent into the crumb as it bakes.'
+  fr: '**Romarin.** Enfoncez les brins dans les alvéoles à la fin de l''étape 6, une fois la saumure versée. L''huile autour d''eux porte le parfum dans la mie à la cuisson.'
+  ingredients:
+  - item:
+      en: Rosemary
+      fr: Romarin
+    amount: 2
+    unit: sprigs
+    notes:
+      en: fresh
+      fr: frais
+- en: '**Cherry tomatoes.** Press them, cut side up, into the dimples at the end of step 6 with the brine. They roast in the oil and add a sweet, juicy burst. Check that the base is crisp before you pull the pan.'
+  fr: '**Tomates cerises.** Enfoncez-les, face coupée vers le haut, dans les alvéoles à la fin de l''étape 6 avec la saumure. Elles rôtissent dans l''huile et ajoutent une note douce et juteuse. Vérifiez que le dessous est croustillant avant de sortir la plaque.'
+  ingredients:
+  - item:
+      en: Cherry tomatoes
+      fr: Tomates cerises
+    amount: 150
+    unit: g
+    notes:
+      en: halved
+      fr: coupées en deux

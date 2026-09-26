@@ -1,0 +1,103 @@
+<template id="tmpl-ingredient-item">
+  <li class="ing-row">
+    <input type="checkbox" class="ing-checkbox check" tabindex="-1" />
+    <span class="ing-amount ing-amount-str"></span>
+    <div class="ing-main">
+      <span class="ing-name"></span>
+      <span class="ing-notes"></span>
+    </div>
+  </li>
+</template>
+
+<template id="tmpl-step-item">
+  <div class="step-row" data-timer="idle">
+    <div class="step-mark">
+      <input type="checkbox" class="step-checkbox check" tabindex="-1" />
+      <strong class="step-num"></strong>
+    </div>
+    <div class="step-main">
+      <div class="step-text prose"></div>
+      <div class="step-timer" hidden>
+        <button type="button" class="timer-pill" data-action="timer-start">
+          <svg class="icon icon-sm" aria-hidden="true">
+            <use href="#i-play"></use>
+          </svg>
+          <span class="timer-pill-time"></span>
+          <span class="timer-pill-label"></span>
+        </button>
+        <div class="timer-live">
+          <div class="timer-readout">
+            <span class="timer-label"></span>
+            <span class="timer-digits"></span>
+            <span class="timer-sub"></span>
+            <span class="timer-next"></span>
+            <span class="timer-round chip"></span>
+          </div>
+          <div class="timer-buttons">
+            <button
+              type="button"
+              class="timer-btn tb-minus"
+              data-action="timer-adjust"
+              data-arg="-1"
+            >
+              <span aria-hidden="true">−1</span>
+            </button>
+            <button
+              type="button"
+              class="timer-btn tb-plus"
+              data-action="timer-adjust"
+              data-arg="1"
+            >
+              <span aria-hidden="true">+1</span>
+            </button>
+            <button
+              type="button"
+              class="timer-btn tb-toggle"
+              data-action="timer-toggle"
+            >
+              <svg class="icon ic-pause" aria-hidden="true">
+                <use href="#i-pause"></use>
+              </svg>
+              <svg class="icon ic-resume" aria-hidden="true">
+                <use href="#i-play"></use>
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="timer-btn tb-cancel"
+              data-action="timer-cancel"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+            </button>
+            <button
+              type="button"
+              class="timer-btn tb-ok"
+              data-action="timer-ack"
+            ></button>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="timer-nudge"
+          data-action="timer-nudge-dismiss"
+          hidden
+        ></button>
+      </div>
+    </div>
+    <div class="timer-ticks" aria-hidden="true" hidden></div>
+    <div class="timer-bar" aria-hidden="true"></div>
+  </div>
+</template>
+
+<!-- Cues, watch-outs and ideas share one callout; the list's data-tone picks the colour and icon -->
+<template id="tmpl-callout-item">
+  <div class="callout">
+    <svg class="icon callout-icon" aria-hidden="true">
+      <use href="#i-bulb"></use>
+    </svg>
+    <div class="callout-body">
+      <div class="callout-text prose"></div>
+      <ul class="idea-ings"></ul>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,11 @@
+*.jpg
+*.pyc
+__pycache__/
+
+
+recipes.md
+recipes-back-up.md
+TODO.md
+.pii-denylist
+export/
+dist/

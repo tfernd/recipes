@@ -1,0 +1,188 @@
+id: boule-cocotte
+title:
+  en: '*Boule* in a Dutch oven'
+  fr: '*Boule* en cocotte'
+subtitle:
+  en: A round country loaf with a thick crust
+  fr: Tourte de campagne à croûte épaisse
+origin:
+  flag: 🇫🇷
+  country:
+    en: France
+    fr: France
+collection: world_classics
+course: flatbread_dough
+appliance: oven
+difficulty: 3
+baseServings: 1
+yieldUnit:
+  en: pieces
+  fr: pièces
+timings:
+  prepMin: 35
+  cookMin: 90
+  restMin: 335
+  totalMin: 460
+thermal:
+  tempC: 250
+  label:
+    en: Cocotte 250°C, then 230°C
+    fr: Cocotte 250 °C, puis 230 °C
+  vessel:
+    en: Dutch oven, about 5 liters, with a lid
+    fr: Cocotte d'environ 5 litres, avec couvercle
+tags:
+- bread
+ingredients:
+- item:
+    en: Bread flour
+    fr: Farine de force
+  amount: 500
+  unit: g
+  notes:
+    en: about 12% protein
+    fr: environ 12 % de protéines
+- item:
+    en: Water
+    fr: Eau
+  amount: 360
+  unit: ml
+  notes:
+    en: about 24°C. This is 72% of the flour weight.
+    fr: environ 24 °C. C'est 72 % du poids de farine.
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 10
+  unit: g
+- item:
+    en: Instant yeast
+    fr: Levure instantanée
+  amount: 2
+  unit: g
+steps:
+- en: '**Mix** the flour and the **360 ml** of water by hand until no dry flour remains. Cover and rest for **30 minutes**. Leave the salt out for now.'
+  fr: '**Mélangez** la farine et les **360 ml** d''eau à la main jusqu''à ce qu''il ne reste plus de farine sèche. Couvrez et laissez reposer **30 minutes**. Gardez le sel pour plus tard.'
+  timer:
+    minutes: 30
+    label:
+      en: Rest, covered
+      fr: Repos couvert
+- en: '**Pinch** the salt and the **2 g** of yeast into the dough with a wet hand, squeezing it between thumb and fingers, until it feels smoother, about **2 minutes**.'
+  fr: '**Pincez** le sel et les **2 g** de levure dans la pâte d''une main mouillée, en la serrant entre le pouce et les doigts, jusqu''à ce qu''elle soit plus lisse, environ **2 minutes**.'
+  timer:
+    minutes: 2
+    label:
+      en: Work in the salt
+      fr: Incorporer le sel
+- en: '**Fold** the dough four times, **30 minutes** apart, keeping it near **24°C**. Wet one hand, lift one side, stretch it up, and lay it over the middle; turn the bowl and do the other three sides. By the fourth fold the dough feels tighter and holds a dome.'
+  fr: '**Rabattez** la pâte quatre fois, à **30 minutes** d''intervalle, en la gardant vers **24 °C**. Une main mouillée, levez un côté, étirez-le et posez-le au centre ; tournez le bol et faites les trois autres côtés. Au quatrième rabat, la pâte est plus ferme et garde un dôme.'
+  timer:
+    minutes: 30
+    label:
+      en: Next fold
+      fr: Prochain rabat
+    rounds: 4
+- en: '**Leave** it covered until it is jiggly and about **50 to 70%** larger, usually **60 to 90 minutes** after the last fold. Do not wait for a full double.'
+  fr: '**Laissez** couvert jusqu''à ce que la pâte tremble et ait grossi d''environ **50 à 70 %**, en général **60 à 90 minutes** après le dernier rabat. N''attendez pas un double complet.'
+  timer:
+    minutes: 60
+    label:
+      en: Rise
+      fr: Pousse
+- en: '**Turn** the dough out. With floured hands and a scraper, fold the edge into the center all the way around, then flip it seam-down. Rest it uncovered for **20 minutes**.'
+  fr: '**Renversez** la pâte. Mains farinées et corne, rabattez le bord vers le centre tout autour, puis retournez-la soudure en dessous. Laissez reposer à découvert **20 minutes**.'
+  timer:
+    minutes: 20
+    label:
+      en: Rest, uncovered
+      fr: Repos à découvert
+- en: '**Tighten** the boule: cup your hands behind it and drag it toward you a few times until the surface is taut. Set it seam-up in a lightly floured bowl, lay plastic film over the bowl and a cloth over the film, and leave it in a warm place, usually in the sun, for **45 to 75 minutes**, until a finger dent springs back slowly.'
+  fr: '**Serrez** la boule : placez les mains derrière et tirez-la vers vous plusieurs fois jusqu''à ce que la surface soit tendue. Posez-la soudure au-dessus dans un bol légèrement fariné, couvrez le bol d''un film plastique puis d''un linge, et laissez au chaud, souvent au soleil, **45 à 75 minutes**, jusqu''à ce qu''une empreinte de doigt revienne lentement.'
+  timer:
+    minutes: 45
+    label:
+      en: Final proof
+      fr: Apprêt final
+- en: '**Heat** the cocotte, lid on, in the oven at **250°C** for **45 minutes**, starting while the boule proofs so the pot is ready when the dough is. Turn the dough onto parchment, seam down, and score one slash about **1 cm** deep with the blade nearly flat, or a simple cross.'
+  fr: '**Chauffez** la cocotte, couvercle dessus, au four à **250 °C** pendant **45 minutes**, en commençant pendant l''apprêt pour qu''elle soit prête en même temps que la pâte. Renversez la pâte sur un papier, soudure en dessous, et grignez un coup d''environ **1 cm** de profondeur, lame presque à plat, ou une simple croix.'
+  timer:
+    minutes: 45
+    label:
+      en: Pot preheat
+      fr: Cocotte au four
+- en: '**Lower** the dough in on its parchment, lid on, and bake **20 minutes** at **250°C**.'
+  fr: '**Descendez** la pâte dans la cocotte sur son papier, couvercle fermé, et cuisez **20 minutes** à **250 °C**.'
+  timer:
+    minutes: 20
+    label:
+      en: Lid on
+      fr: Couvercle fermé
+- en: '**Take** the lid off, drop the oven to **230°C**, and bake **20 to 25 minutes** more, until the crust is deep brown and the center reads about **96–98°C**.'
+  fr: '**Ôtez** le couvercle, baissez à **230 °C**, et poursuivez **20 à 25 minutes**, jusqu''à une croûte brun foncé et un cœur vers **96–98 °C**.'
+  timer:
+    minutes: 20
+    label:
+      en: Lid off
+      fr: Sans couvercle
+- en: '**Cool** on a rack for at least **1 hour** before you cut.'
+  fr: '**Refroidissez** sur grille au moins **1 heure** avant de couper.'
+  timer:
+    minutes: 60
+    label:
+      en: Cool before cutting
+      fr: Refroidir avant de couper
+science:
+  en: |-
+    A good *boule* has a **thick, deep-brown crust**, a round springy shape, and a moist, open crumb. This recipe gets there without kneading.
+
+    The flour and water rest alone for **30 minutes** first, a step called *autolyse*. The flour soaks up the water and the gluten starts to form by itself. The salt and yeast join only after this rest.
+
+    At **72%** water the dough is too wet to knead hard. Instead, the **folds** stretch the gluten and stack it up while the gas stays inside, so the dough tightens and holds a dome.
+
+    The closed cocotte traps the steam that comes off the loaf for the first **20 minutes**. The skin stays flexible, so the loaf can still spring up. With the **lid off**, the steam leaves and the crust browns and thickens.
+  fr: |-
+    Une bonne *boule* a une **croûte épaisse et bien brune**, une forme ronde qui a poussé, et une mie humide et ouverte. Cette recette y arrive sans pétrir.
+
+    La farine et l'eau reposent d'abord seules **30 minutes**, ce qu'on appelle l'*autolyse*. La farine absorbe l'eau et le gluten commence à se former tout seul. Le sel et la levure n'arrivent qu'après ce repos.
+
+    À **72 %** d'eau, la pâte est trop mouillée pour un pétrissage dur. Ce sont les **rabats** qui étirent le gluten et l'empilent, pendant que le gaz reste à l'intérieur : la pâte se resserre et garde un dôme.
+
+    La cocotte fermée retient la vapeur qui sort du pain pendant les **20 premières minutes**. La peau reste souple, et le pain peut encore gonfler. **Couvercle ôté**, la vapeur part et la croûte dore et épaissit.
+proTips:
+- en: In a sunny spot, keep the **cloth** over the film. The film stops the surface drying into a skin, and the cloth shields the dough from the direct heat of the sun.
+  fr: Au soleil, gardez le **linge** sur le film. Le film évite que la surface sèche en croûte, et le linge protège la pâte de la chaleur directe du soleil.
+- en: After the last fold, look for a dough that **jiggles** in one piece and has grown by about half, not a balloon. A full double at **24°C** is already late for this hydration.
+  fr: Après le dernier rabat, cherchez une pâte qui **tremble** d'un bloc et a grossi d'environ la moitié, pas un ballon. Un double complet à **24 °C** est déjà tard pour cette hydratation.
+- en: The pot and its lid sit at **250°C**. Use thick oven gloves, and lower the dough in by lifting the corners of the parchment.
+  fr: La cocotte et son couvercle sont à **250 °C**. Prenez de gros gants de four et descendez la pâte en la soulevant par les coins du papier.
+gotchas:
+- en: '[alert]A cold cocotte[/alert]. The loaf sits and spreads instead of springing up. Give the pot and the lid the full **45 minutes** at **250°C** before the dough goes in.'
+  fr: '[alert]Une cocotte froide[/alert]. Le pain s''étale au lieu de pousser. Laissez la cocotte et le couvercle chauffer les **45 minutes** complètes à **250 °C** avant d''enfourner.'
+- en: '[alert]Full sun with no cloth[/alert]. The side facing the light overproofs and the skin dries. Film on the bowl, cloth over the film, and bake when the dent springs back slowly, about **45 to 75 minutes**.'
+  fr: '[alert]Plein soleil sans linge[/alert]. Le côté exposé à la lumière pousse trop et la peau sèche. Film sur le bol, linge sur le film, et enfournez quand l''empreinte revient lentement, vers **45 à 75 minutes**.'
+- en: '[alert]Cutting while it is hot[/alert]. The crumb is still setting and turns gummy. Wait at least **1 hour** on the rack.'
+  fr: '[alert]Couper tant que c''est chaud[/alert]. La mie finit de prendre et devient pâteuse. Attendez au moins **1 heure** sur la grille.'
+ideas:
+- en: '**Walnuts.** Coarsely chop them and fold them in with the last fold in step 3. They add a nutty taste and a tender crunch, and the crumb turns slightly less open. The times stay the same.'
+  fr: '**Noix.** Concassez-les grossièrement et incorporez-les au dernier rabat, à l''étape 3. Elles apportent un goût de noisette et un croquant tendre, et la mie devient un peu moins ouverte. Les temps ne changent pas.'
+  ingredients:
+  - item:
+      en: Walnuts
+      fr: Noix
+    amount: 150
+    unit: g
+    notes:
+      en: shelled, coarsely chopped
+      fr: décortiquées, concassées grossièrement
+- en: '**Whole wheat flour.** Swap part of the bread flour for whole wheat when you mix in step 1. The loaf tastes nuttier and the crumb is a little denser. At this hydration the water usually stays the same, but add a splash if the dough feels stiff.'
+  fr: '**Farine complète.** Remplacez une partie de la farine de force par de la farine complète au mélange, à l''étape 1. Le pain a plus de goût de noisette et la mie est un peu plus dense. À cette hydratation, l''eau reste en général la même, mais ajoutez un filet si la pâte paraît ferme.'
+  ingredients:
+  - item:
+      en: Whole wheat flour
+      fr: Farine complète
+    amount: 100
+    unit: g
+    notes:
+      en: T150, in place of the same weight of bread flour
+      fr: T150, à la place du même poids de farine de force

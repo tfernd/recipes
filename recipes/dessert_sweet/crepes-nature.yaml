@@ -1,0 +1,162 @@
+id: crepes-nature
+title:
+  en: Plain *crepes*
+  fr: '*Crêpes* nature'
+subtitle:
+  en: Thin, supple, lightly buttered, for sweet or savory fillings
+  fr: Fines, souples et légèrement beurrées, pour garnir en sucré ou en salé
+origin:
+  flag: 🇫🇷
+  country:
+    en: France
+    fr: France
+collection: family_heritage
+course: dessert_sweet
+appliance: stovetop_pan
+difficulty: 1
+baseServings: 10
+yieldUnit:
+  en: pieces
+  fr: pièces
+timings:
+  prepMin: 15
+  cookMin: 20
+  restMin: 60
+  totalMin: 95
+thermal:
+  tempC: 190
+  label:
+    en: Hot crepe pan, about 190°C
+    fr: Crêpière chaude, environ 190 °C
+  vessel:
+    en: Crepe pan
+    fr: Crêpière
+tags:
+- crepe
+ingredients:
+- item:
+    en: Wheat flour
+    fr: Farine de blé
+  amount: 250
+  unit: g
+  notes:
+    en: T45 or T55
+    fr: T45 ou T55
+- item:
+    en: Fine salt
+    fr: Sel fin
+  amount: 1
+  unit: pinch
+- item:
+    en: Eggs
+    fr: Œufs
+  amount: 3
+  unit: piece
+- item:
+    en: Milk
+    fr: Lait
+  amount: 500
+  unit: ml
+  notes:
+    en: added in two parts of 250 ml
+    fr: en deux fois 250 ml
+- item:
+    en: Butter
+    fr: Beurre
+  amount: 30
+  unit: g
+  notes:
+    en: melted and cooled until just warm, for the batter
+    fr: fondu et tiédi, pour la pâte
+- item:
+    en: Butter for the pan
+    fr: Beurre pour la poêle
+  amount: 10
+  unit: g
+  notes:
+    en: to wipe the pan between crepes
+    fr: pour graisser la poêle entre les crêpes
+steps:
+- en: '**Whisk** the flour and salt in a bowl. Pour in the first **250 ml** of milk and whisk into a thick, smooth paste with no dry pockets.'
+  fr: '**Fouettez** la farine et le sel dans un saladier. Versez les premiers **250 ml** de lait et fouettez jusqu''à une pâte épaisse et lisse, sans poches de farine sèche.'
+- en: '**Add** the eggs one at a time, whisking each one in fully before the next. The paste loosens and turns glossy.'
+  fr: '**Ajoutez** les œufs un par un, en incorporant bien chacun avant le suivant. La pâte se détend et devient brillante.'
+- en: '**Whisk in** the remaining **250 ml** of milk, then the **30 g** of melted butter. The batter should look like single cream.'
+  fr: '**Incorporez** les **250 ml** de lait restants, puis les **30 g** de beurre fondu. La pâte doit avoir l''aspect d''une crème liquide.'
+- en: '**Cover** and rest the batter for **1 hour** at room temperature. Stir it once before cooking: it should coat a ladle in a thin film and still run off freely.'
+  fr: '**Couvrez** et laissez reposer **1 heure** à température ambiante. Remuez une fois avant la cuisson : la pâte doit napper la louche d''un film fin et couler librement.'
+  timer:
+    minutes: 60
+    label:
+      en: Rest the batter
+      fr: Repos de la pâte
+- en: '**Heat** the crepe pan over medium-high heat to about **190°C**, then wipe it with a little butter. A drop of batter should **sizzle** straight away.'
+  fr: '**Chauffez** la crêpière à feu moyen-vif, vers **190 °C**, puis frottez-la d''un peu de beurre. Une goutte de pâte doit **grésiller** aussitôt.'
+- en: '**Pour** a small ladle into the centre and tilt the pan straight away, so the batter runs to the edge in a thin layer. Cook about **1 minute**, until the edges turn lacy and **lift** and the top looks matte.'
+  fr: '**Versez** une petite louche au centre et inclinez aussitôt la poêle pour que la pâte file jusqu''au bord en couche fine. Cuisez environ **1 minute**, jusqu''à ce que les bords dentellent, se **soulèvent** et que le dessus soit mat.'
+  timer:
+    minutes: 1
+    label:
+      en: First side
+      fr: Premier côté
+- en: '**Flip** and cook the second side for about **30 seconds**. Slide the crepe onto a plate, and wipe the pan with butter again whenever it looks dry.'
+  fr: '**Retournez** et cuisez l''autre face environ **30 secondes**. Glissez la crêpe sur une assiette, et regraissez la poêle dès qu''elle paraît sèche.'
+  timer:
+    minutes: 0.5
+    label:
+      en: Second side
+      fr: Second côté
+science:
+  en: |-
+    A good crepe is thin enough to let light through and soft enough to **fold without cracking**. Every step of the method serves that.
+
+    Flour lumps because the outside of each clump gets wet first and **seals the dry flour inside**. Starting with only **250 ml** of milk gives a thick paste you can whisk hard, and that breaks the clumps *before* the batter turns thin and slippery.
+
+    The **1 hour** rest gives the flour time to soak up the liquid fully, and lets the gluten you built while whisking **relax**. The batter becomes smoother, and it **spreads** across the pan instead of pulling back.
+
+    On the hot pan, the egg **sets** and the starch swells and firms in about a minute. The thin sheet holds together before it has time to tear, and the butter in the batter keeps it **supple** as it cools.
+  fr: |-
+    Une bonne crêpe est assez fine pour laisser passer la lumière et assez souple pour **se plier sans casser**. Toute la méthode sert ce but.
+
+    La farine fait des grumeaux parce que l'extérieur de chaque paquet se mouille d'abord et **enferme la farine sèche à l'intérieur**. Commencer avec seulement **250 ml** de lait donne une pâte épaisse qu'on peut fouetter fort, ce qui casse les grumeaux *avant* que la pâte devienne fluide et glissante.
+
+    Le repos d'**1 heure** laisse à la farine le temps d'absorber tout le liquide, et **détend** le gluten formé en fouettant. La pâte devient plus lisse, et elle **s'étale** dans la poêle au lieu de se rétracter.
+
+    Sur la poêle chaude, l'œuf **prend** et l'amidon gonfle et se fige en une minute environ. La feuille fine se tient avant d'avoir le temps de se déchirer, et le beurre de la pâte la garde **souple** en refroidissant.
+proTips:
+- en: The **first crepe** is a test. If it comes out thick and pale, the pan was not hot enough or the ladle was too full. Adjust, and the next one should be thin with a lacy, golden edge.
+  fr: La **première crêpe** sert d'essai. Si elle sort épaisse et pâle, la poêle n'était pas assez chaude ou la louche trop pleine. Ajustez, et la suivante doit être fine, avec un bord doré et dentelé.
+- en: Watch for **small holes** opening on the surface as the crepe cooks. That is steam escaping through the thin batter, and it tells you the pan is at the right heat.
+  fr: Guettez les **petits trous** qui s'ouvrent à la surface pendant la cuisson. C'est la vapeur qui s'échappe à travers la pâte fine, et cela vous dit que la poêle est à la bonne chaleur.
+gotchas:
+- en: '[alert]Pouring all **500 ml** of milk at once[/alert]. The flour floats in lumps you cannot whisk out, and they cook into hard specks. Start with **250 ml**, whisk smooth, then loosen.'
+  fr: '[alert]Verser les **500 ml** de lait d''un coup[/alert]. La farine flotte en grumeaux impossibles à fouetter, qui cuisent en petits points durs. Commencez par **250 ml**, lissez, puis allongez.'
+- en: '[alert]A pan that is not hot enough[/alert]. The batter sits in a puddle, steams instead of setting, and tears when you lift it. Wait until a drop sizzles, at about **190°C**.'
+  fr: '[alert]Une poêle pas assez chaude[/alert]. La pâte reste en flaque, cuit à la vapeur au lieu de prendre, et se déchire quand on la soulève. Attendez qu''une goutte grésille, vers **190 °C**.'
+- en: '[alert]Skipping the **1 hour** rest[/alert]. The flour is only half soaked, so the crepes come out stiff and crack when you fold them. Cover the bowl and wait, then stir before the first ladle.'
+  fr: '[alert]Sauter le repos d''**1 heure**[/alert]. La farine n''est qu''à moitié hydratée : les crêpes sortent raides et cassent au pliage. Couvrez le saladier, attendez, puis remuez avant la première louche.'
+ideas:
+- en: '**Orange blossom water.** Stir it into the batter with the melted butter in step 3. It scents the crepes without changing the texture of the batter.'
+  fr: '**Eau de fleur d''oranger.** Incorporez-la à la pâte avec le beurre fondu, à l''étape 3. Elle parfume les crêpes sans changer la texture de la pâte.'
+  ingredients:
+  - item:
+      en: Orange blossom water
+      fr: Eau de fleur d'oranger
+    amount: 1
+    unit: tbsp
+- en: '**Sugar and lemon.** Sprinkle the sugar over each crepe as it comes off the pan in step 7, squeeze the lemon over it and fold. Sugar and juice turn syrupy and sharp-sweet. The batter does not change.'
+  fr: '**Sucre et citron.** Saupoudrez chaque crêpe de sucre dès qu''elle sort de la poêle, à l''étape 7, pressez le citron dessus et pliez. Le sucre et le jus forment un sirop aigre-doux. La pâte ne change pas.'
+  ingredients:
+  - item:
+      en: Caster sugar
+      fr: Sucre en poudre
+    amount: 100
+    unit: g
+  - item:
+      en: Lemon
+      fr: Citron
+    amount: 2
+    unit: piece
+    notes:
+      en: juice only
+      fr: jus seulement
