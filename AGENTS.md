@@ -229,6 +229,30 @@ In the shared HTML, run `validateRecipes()` in the browser console. It checks:
 
 # Part 2: This repo
 
+## Quick start: add a recipe from a photo or text (do this, in this order)
+
+1. **Look at one sibling, not the tree.** Read one YAML in `recipes/<course>/` of the same course (`chili-con-carne.yaml` is the cleanest model). `ls recipes/*` first: the dish may already exist under another id (a "lasagne" request found `classic-lasagna`, a Bolognese; the family version was added beside it, not over it). Never overwrite an existing recipe; give the new one its own id.
+2. **Write the one file** `recipes/<course>/<id>.yaml` with Write. Fill every field of Part 1. The source usually has only a title, an ingredient list and one time: you add the steps, timers, science, cues, gotchas and two ideas, and you say so.
+3. **Source has no amounts?** Keep the source's ingredient list as is, take standard amounts for `baseServings` 6, and tell the user that the amounts are yours. A béchamel is 40 g butter, 40 g flour, 600 ml milk (1:1:15). Do not invent a brand: "genre Barilla" becomes "dry no-boil sheets".
+4. **Titles from the source.** Use the source's title minus any possessive or personal word. Never write a family role word (mother, grandmother, father, in either language) or any first name anywhere (title, notes, comments, commit message). The family name "Renault-Fernandes" is the only allowed name.
+5. **Numbers that must agree.** `totalMin` = prep + cook + rest; `cookMin` is the sum of every cooked step; timers (each `minutes` × `rounds`) sum to at most `totalMin`; a range takes its low end in `timer.minutes`; the same digits appear in the step in `en` and `fr`; `every.minutes` < `minutes`. Bold, italic, `[alert]` counts match field by field.
+6. **Run once:** `export PATH=$HOME/.local/bin:$PATH && ./run.sh build && ./run.sh test`. Both pass or you fix the file. (`./run.sh all` also formats and exports; skip it for a plain recipe add: `format` may touch other files.) Expect `N recipes` in the build line and `grep -c <id> dist/*.html docs/index.html` to be 1 each.
+7. **Commit** only the recipe, `docs/index.html` and any doc change. `dist/` and `export/` are git-ignored. Commit message: short, plus the attribution lines the session gives. No personal name, no model name.
+8. **Push** to the branch the session names (`claude/...`), never to `main` without permission.
+
+## Publishing (GitHub Pages)
+
+- `build.py` writes the same page to `dist/Renault-Fernandes-Recipes.html` (git-ignored) and to `docs/index.html` (tracked). Pages serves `docs/` from `main`, so the live link is `https://tfernd.github.io/recipes/` and it updates only after the work reaches `main`.
+- The session's GitHub proxy blocks `gh api repos/.../pages`, so you cannot read the Pages settings. Do not retry it. Say that the link goes live once the branch is merged (or on request, once `main` is pushed), and give the URL.
+- No pull request unless the user asks. Opening one is the normal way to reach `main`.
+
+## Environment facts that cost time before
+
+- `uv` is `~/.local/bin/uv`; put it on PATH in the same command as `./run.sh`. `UV_NATIVE_TLS` warnings are harmless.
+- `.github/` does not exist; there is no CI. The tests are the only gate.
+- `plan.md` is an old plan, not a spec. Part 1 and the code are the truth.
+- Ingredient `unit` codes and `tags` are free strings in the model, but `unit` must have a label in `assets/config.json`. If you need a new unit, add it there.
+
 ## Layout and commands
 
 ```
